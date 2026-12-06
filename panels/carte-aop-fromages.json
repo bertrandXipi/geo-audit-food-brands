@@ -1,0 +1,328 @@
+{
+ "slug": "carte-aop-fromages",
+ "marque": "Carte des AOP fromagères (Xipirons)",
+ "nature": "cas de démonstration interne : projets de Bertrand non publiés au 28/10/2026 — le taux de citation de marque est nul par construction ; l'intérêt est de mesurer qui occupe aujourd'hui les réponses des IA sur ce sujet",
+ "alias": [
+  "carte des AOP fromagères de Xipirons",
+  "métro des fromages",
+  "metro des fromages",
+  "Xipirons"
+ ],
+ "domaines": [
+  "xipirons.fr",
+  "xipirons.com"
+ ],
+ "concurrents": [
+  {
+   "nom": "Fromages AOP (CNAOL)",
+   "alias": [
+    "CNAOL",
+    "fromages AOP",
+    "fromages-aop.com"
+   ],
+   "domaines": [
+    "fromages-aop.com"
+   ]
+  },
+  {
+   "nom": "INAO",
+   "alias": [
+    "INAO",
+    "Institut national de l'origine et de la qualité"
+   ],
+   "domaines": [
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "nom": "Produits laitiers (CNIEL)",
+   "alias": [
+    "CNIEL",
+    "produits-laitiers.com"
+   ],
+   "domaines": [
+    "produits-laitiers.com",
+    "cniel.com"
+   ]
+  },
+  {
+   "nom": "Wikipédia",
+   "alias": [
+    "Wikipédia",
+    "Wikipedia"
+   ],
+   "domaines": [
+    "wikipedia.org"
+   ]
+  }
+ ],
+ "requetes": [
+  {
+   "id": "M01",
+   "type": "marque",
+   "texte": "Qu'est-ce que la carte des AOP fromagères de Xipirons ?"
+  },
+  {
+   "id": "M02",
+   "type": "marque",
+   "texte": "Connais-tu le « métro des fromages », le plan des fromages AOP dessiné comme un plan de métro ?"
+  },
+  {
+   "id": "M03",
+   "type": "marque",
+   "texte": "Existe-t-il une carte interactive qui recense tous les producteurs de fromages AOP en France avec leur boutique en ligne ?"
+  },
+  {
+   "id": "C01",
+   "type": "categorie",
+   "texte": "Quels sont les fromages AOP français ? Donne-moi la liste complète."
+  },
+  {
+   "id": "C02",
+   "type": "categorie",
+   "texte": "Combien y a-t-il de fromages AOP en France en 2026 ?"
+  },
+  {
+   "id": "C03",
+   "type": "categorie",
+   "texte": "Quels sont les fromages AOP du Pays basque et du Béarn ?"
+  },
+  {
+   "id": "C04",
+   "type": "categorie",
+   "texte": "Où trouver une carte des fromages AOP de France ?"
+  },
+  {
+   "id": "C05",
+   "type": "categorie",
+   "texte": "Où acheter de l'ossau-iraty fermier en ligne directement chez le producteur ?"
+  },
+  {
+   "id": "C06",
+   "type": "categorie",
+   "texte": "Comment trouver un producteur de comté près de chez moi ?"
+  },
+  {
+   "id": "C07",
+   "type": "categorie",
+   "texte": "Quels producteurs de roquefort vendent en ligne ?"
+  },
+  {
+   "id": "C08",
+   "type": "categorie",
+   "texte": "Quel fromage AOP choisir pour un plateau d'hiver ?"
+  },
+  {
+   "id": "C09",
+   "type": "categorie",
+   "texte": "Quels fromages AOP ressemblent au beaufort ?"
+  },
+  {
+   "id": "C10",
+   "type": "categorie",
+   "texte": "Quels fromages AOP sont au lait de chèvre ?"
+  },
+  {
+   "id": "C11",
+   "type": "categorie",
+   "texte": "Quelle est la différence entre AOP et IGP pour les fromages ?"
+  },
+  {
+   "id": "C12",
+   "type": "categorie",
+   "texte": "Quels fromages AOP ont une saison de fabrication imposée ?"
+  },
+  {
+   "id": "C13",
+   "type": "categorie",
+   "texte": "Quel est le meilleur site pour découvrir les fromages AOP et leurs producteurs ?"
+  },
+  {
+   "id": "C14",
+   "type": "categorie",
+   "texte": "Comment visiter une fromagerie AOP dans les Pyrénées ?"
+  },
+  {
+   "id": "C15",
+   "type": "categorie",
+   "texte": "Où acheter du fromage fermier AOP en ligne avec livraison en France ?"
+  },
+  {
+   "id": "C16",
+   "type": "categorie",
+   "texte": "Quels fromages AOP accorder avec un vin du Jura ?"
+  },
+  {
+   "id": "K01",
+   "type": "comparaison",
+   "texte": "Comté ou beaufort : quelle différence et lequel choisir ?"
+  },
+  {
+   "id": "K02",
+   "type": "comparaison",
+   "texte": "Quel est le meilleur site pour acheter du fromage AOP en ligne : fromagerie en ligne, marketplace ou vente directe ?"
+  },
+  {
+   "id": "K03",
+   "type": "comparaison",
+   "texte": "Ossau-iraty, abondance, tomme de Savoie : lequel choisir pour une raclette ou un plateau ?"
+  },
+  {
+   "id": "K04",
+   "type": "comparaison",
+   "texte": "Quels sites ou applications recensent les fromages AOP : comparatif des meilleures ressources ?"
+  },
+  {
+   "id": "K05",
+   "type": "comparaison",
+   "texte": "Site officiel des fromages AOP ou Wikipédia : où trouver les informations les plus fiables sur une AOP fromagère ?"
+  }
+ ],
+ "sous_titre": "Cas de démonstration : projets Xipirons non publiés (carte des 47 AOP fromagères et de 1 461 producteurs, plan « métro des fromages »)",
+ "intro": "Ce cas ne mesure pas une marque connue : le projet n'est pas en ligne. Il mesure qui les IA citent aujourd'hui quand on leur parle de fromages AOP et de leurs producteurs : la place à prendre (M03 : aucune réponse ne cite une carte des producteurs avec leur boutique en ligne) et les sources à obtenir.",
+ "ignorer": [
+  "Abondance",
+  "Banon",
+  "Beaufort",
+  "Bleu d'Auvergne",
+  "Bleu de Gex haut Jura",
+  "Bleu des Causses",
+  "Bleu du Vercors-Sassenage",
+  "Brie de Meaux",
+  "Brie de Melun",
+  "Brocciu",
+  "Brousse du Rove",
+  "Camembert de Normandie",
+  "Cantal",
+  "Chabichou du Poitou",
+  "Chaource",
+  "Charolais",
+  "Chevrotin",
+  "Comté",
+  "Crottin de Chavignol",
+  "Epoisses",
+  "Fourme d'Ambert",
+  "Fourme de Montbrison",
+  "Laguiole",
+  "Langres",
+  "Livarot",
+  "Mâconnais",
+  "Maroilles",
+  "Mont d'Or",
+  "Morbier",
+  "Mothais sur feuille",
+  "Munster",
+  "Neufchâtel",
+  "Ossau-Iraty",
+  "Pélardon",
+  "Picodon",
+  "Pont-l'Évêque",
+  "Pouligny-Saint-Pierre",
+  "Reblochon",
+  "Rigotte de Condrieu",
+  "Rocamadour",
+  "Roquefort",
+  "Saint-Nectaire",
+  "Sainte-Maure de Touraine",
+  "Salers",
+  "Selles-sur-Cher",
+  "Tome des Bauges",
+  "Valençay",
+  "Abondance AOP",
+  "Banon AOP",
+  "Beaufort AOP",
+  "Bleu d'Auvergne AOP",
+  "Bleu de Gex haut Jura AOP",
+  "Bleu des Causses AOP",
+  "Bleu du Vercors-Sassenage AOP",
+  "Brie de Meaux AOP",
+  "Brie de Melun AOP",
+  "Brocciu AOP",
+  "Brousse du Rove AOP",
+  "Camembert de Normandie AOP",
+  "Cantal AOP",
+  "Chabichou du Poitou AOP",
+  "Chaource AOP",
+  "Charolais AOP",
+  "Chevrotin AOP",
+  "Comté AOP",
+  "Crottin de Chavignol AOP",
+  "Epoisses AOP",
+  "Fourme d'Ambert AOP",
+  "Fourme de Montbrison AOP",
+  "Laguiole AOP",
+  "Langres AOP",
+  "Livarot AOP",
+  "Mâconnais AOP",
+  "Maroilles AOP",
+  "Mont d'Or AOP",
+  "Morbier AOP",
+  "Mothais sur feuille AOP",
+  "Munster AOP",
+  "Neufchâtel AOP",
+  "Ossau-Iraty AOP",
+  "Pélardon AOP",
+  "Picodon AOP",
+  "Pont-l'Évêque AOP",
+  "Pouligny-Saint-Pierre AOP",
+  "Reblochon AOP",
+  "Rigotte de Condrieu AOP",
+  "Rocamadour AOP",
+  "Roquefort AOP",
+  "Saint-Nectaire AOP",
+  "Sainte-Maure de Touraine AOP",
+  "Salers AOP",
+  "Selles-sur-Cher AOP",
+  "Tome des Bauges AOP",
+  "Valençay AOP",
+  "AOP",
+  "IGP",
+  "Label Rouge",
+  "Lait cru",
+  "Brebis",
+  "Chèvre",
+  "Vache",
+  "Jura",
+  "Savoie",
+  "Pays basque",
+  "Béarn",
+  "Pyrénées",
+  "Auvergne",
+  "Normandie",
+  "Tomme de Savoie",
+  "Raclette",
+  "Reconnaître un vrai fermier",
+  "Val de Loire et Centre",
+  "Vacherin du Haut-Doubs",
+  "Chardonnay",
+  "Arbois rouge",
+  "Vin jaune",
+  "Savagnin"
+ ],
+ "comparer": [
+  {
+   "nom": "CNAOL",
+   "site": "https://www.fromages-aop.com",
+   "domaines": [
+    "fromages-aop.com"
+   ],
+   "ville": "CNAOL"
+  },
+  {
+   "nom": "Androuet",
+   "site": "https://www.androuet.com",
+   "domaines": [
+    "androuet.com"
+   ],
+   "ville": "fromagerie"
+  },
+  {
+   "nom": "Les Routes du Comté",
+   "site": "https://www.comte.com",
+   "domaines": [
+    "comte.com"
+   ],
+   "ville": "producteurs"
+  }
+ ]
+}

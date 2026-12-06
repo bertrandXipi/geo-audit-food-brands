@@ -1,0 +1,22 @@
+{
+ "slug": "carte-aop-fromages",
+ "marque": "Carte des AOP fromagères / Métro des fromages (Xipirons)",
+ "horodatage": "2026-10-28T174243",
+ "debut": "2026-10-28T17:42:43+01:00",
+ "panel": "panels/carte-aop-fromages.json",
+ "panel_sha256": "1d3267c3ab16ba862930cae5b798e586474e35876183436c9cc9401762138a2e",
+ "moteurs": [
+  "claude"
+ ],
+ "repetitions": 3,
+ "nb_requetes": 24,
+ "nb_mesures_prevues": 72,
+ "versions_cli": {
+  "claude": "2.1.312 (Claude Code)"
+ },
+ "consigne_systeme": "Tu es un assistant conversationnel grand public. Réponds en français à la question de l'utilisateur, en t'appuyant sur une recherche web si utile, et cite tes sources (URL).",
+ "fin": "2026-10-28T17:50:05+01:00",
+ "nb_mesures": 72,
+ "nb_erreurs": 0,
+ "cout_usd_total": 2.586
+}

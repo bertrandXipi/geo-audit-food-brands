@@ -1,0 +1,1300 @@
+{
+ "date": "2026-10-28T18:02:40+01:00",
+ "slug": "carte-aop-fromages",
+ "marques": [
+  {
+   "nom": "Carte des AOP fromagères (Xipirons)",
+   "site": null,
+   "domaines": [
+    "xipirons.fr",
+    "xipirons.com"
+   ],
+   "recherches": [
+    {
+     "requete": "\"Carte des AOP fromagères (Xipirons)\"",
+     "requetes_lancees": [
+      "Carte des AOP fromagères (Xipirons)"
+     ],
+     "urls": [
+      "https://www.agriculture.gouv.fr/aop-igp-tout-savoir-sur-les-signes-de-qualite-europeens",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20autres.pdf",
+      "https://side-ecom-prod-export.cdi.ch/en/9782737387173-atlas-des-fromages-de-france",
+      "https://www.franceagrimer.fr/content/download/46032/document/07%20-%20Etude%20Dynamique%20AOP%20laiti%C3%A8res.pdf",
+      "https://www.data.gouv.fr/es/datasets/carte-aop-fromage-2-3-cantal-rocamadour-roquefort-aveyron/",
+      "https://www.lsa-conso.fr/le-fromage-etale-ses-differences-regionales,152640",
+      "https://extranet.inao.gouv.fr/fichier/CDCPNOChavignol210318.pdf"
+     ],
+     "titres": [
+      "AOC/AOP, IGP : tout savoir sur les signes officiels de l'origine",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "carte de france labels. janvier 2021",
+      "201806 %20carte%20des%20AOP%20autres",
+      "9782737387173 atlas des fromages de france",
+      "07%20 %20Etude%20Dynamique%20AOP%20laiti%C3%A8res",
+      "carte aop fromage 2 3 cantal rocamadour roquefort aveyron",
+      "Le fromage étale ses différences régionales",
+      "Demande de modification du cahier des charges de l'AOP « Crottin de Chavignol » ou « Chavignol » approuvée par le"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web1.jsonl"
+    },
+    {
+     "requete": "Carte des AOP fromagères (Xipirons)  avis",
+     "requetes_lancees": [
+      "Carte des AOP fromagères (Xipirons)  avis"
+     ],
+     "urls": [
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://www.reussir.fr/chevre/les-fromages-de-chevre-sous-appellation-dorigine-protegee-restent-stables-et-appreciees",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://www.reussir.fr/les-fromages-de-chevre-sous-appellation-dorigine-protegee-restent-stables-et-appreciees",
+      "https://www.reussir.fr/chevre/les-fromages-de-chevre-aop-sont-en-pleine-forme",
+      "https://inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20autres.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/Carte-labels-produits.pdf",
+      "https://www.aop-igp.ch/fileadmin/Dokumente/kampagne2025/karten/PDF/Schweizer_Karte_mit_Legende_EN.pdf",
+      "https://side-ecom-prod-export.cdi.ch/en/9782737387173-atlas-des-fromages-de-france"
+     ],
+     "titres": [
+      "carte de france labels. janvier 2021",
+      "Aller au contenu principal",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "Aller au contenu principal",
+      "Aller au contenu principal",
+      "201806 %20carte%20des%20AOP%20autres",
+      "Carte labels produits",
+      "Schweizer Karte mit Legende EN",
+      "9782737387173 atlas des fromages de france"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web2.jsonl"
+    },
+    {
+     "requete": "Carte des AOP fromagères (Xipirons)  presse article blog",
+     "requetes_lancees": [
+      "Carte des AOP fromagères (Xipirons)  presse article blog"
+     ],
+     "urls": [
+      "https://www.agriculture.gouv.fr/aop-igp-tout-savoir-sur-les-signes-de-qualite-europeens",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20autres.pdf",
+      "https://side-ecom-prod-export.cdi.ch/en/9782737387173-atlas-des-fromages-de-france",
+      "https://www.franceagrimer.fr/content/download/46032/document/07%20-%20Etude%20Dynamique%20AOP%20laiti%C3%A8res.pdf",
+      "https://www.data.gouv.fr/es/datasets/carte-aop-fromage-2-3-cantal-rocamadour-roquefort-aveyron/",
+      "https://www.lsa-conso.fr/le-fromage-etale-ses-differences-regionales,152640",
+      "https://extranet.inao.gouv.fr/fichier/CDCPNOChavignol210318.pdf"
+     ],
+     "titres": [
+      "AOC/AOP, IGP : tout savoir sur les signes officiels de l'origine",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "carte de france labels. janvier 2021",
+      "201806 %20carte%20des%20AOP%20autres",
+      "9782737387173 atlas des fromages de france",
+      "07%20 %20Etude%20Dynamique%20AOP%20laiti%C3%A8res",
+      "carte aop fromage 2 3 cantal rocamadour roquefort aveyron",
+      "Le fromage étale ses différences régionales",
+      "Demande de modification du cahier des charges de l'AOP « Crottin de Chavignol » ou « Chavignol » approuvée par le"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web3.jsonl"
+    },
+    {
+     "requete": "Carte des AOP fromagères (Xipirons) ()",
+     "requetes_lancees": [
+      "\"Carte des AOP fromagères\" Xipirons",
+      "Xipirons carte AOP fromagères blog gourmand avis",
+      "Xipirons office de tourisme fromages AOP carte",
+      "Xipirons annuaire entreprise fromages AOP",
+      "Xipirons presse locale carte des fromages AOP"
+     ],
+     "urls": [
+      "https://www.lapassionduvin.com/solidarite/49707-fromagissez?start=150",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://presse.filiere-laitiere.fr/download-pdf/6048d383eb65d93f5c1f0476",
+      "https://www.tourisme64.com/ou-trouver-les-meilleurs-fromages-aop-ossau-iraty/",
+      "https://www.ariegepyrenees.com/?p=253582",
+      "https://www.slate.fr/story/222287/fromages-gare-contrefacons-produits-aop-appelation-origine-protegee-protection-controles",
+      "https://presse.filiere-laitiere.fr/download-pdf/68e3cb8812a6d280d506d6f3",
+      "https://ossau-iraty.fr/wp-content/uploads/2016/09/DOSSIER-PRESSE-reduit.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2017/04/TK20CSR20Les20fromages.pdf",
+      "https://presse.filiere-laitiere.fr/assets/cp-cnaol-2025-sia-20250204-pdf-06b6d-ef05e.html?dl=1",
+      "https://www.lsa-conso.fr/marche-du-fromage-aop-sous-haute-surveillance,231852",
+      "https://presse.filiere-laitiere.fr/download-pdf/6048d383eb65d93f5c1f0476",
+      "https://odr.inrae.fr/intranet/carto_joomla/index.php/ressource/documents/reseau-qualite/3114-cnaol-inao-chiffres-cle-siqo-lait-2017/file",
+      "https://www.inao.gouv.fr/sites/default/files/2024-11/Chiffres-cl%C3%A9s-laitiers-2017-rectif-2019.pdf",
+      "https://www.slate.fr/story/222287/fromages-gare-contrefacons-produits-aop-appelation-origine-protegee-protection-controles",
+      "https://www.reussir.fr/lesmarches/les-fromages-aop-resistent-mieux-la-crise",
+      "https://www.inao.gouv.fr/content/download/2199/21662/version/1/file/CnaolChiffresCles2016-v4.pdf",
+      "https://odr.inrae.fr:443/intranet/carto_joomla/files/Cnaol_Chiffres_Cles_2019_BD.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2017/04/TK20CSR20Les20fromages.pdf",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://www.tourisme-aveyron.com/sites/default/files/upload/savourer/la-gastronomie-aveyronnnaise/Route%20des%20Fromages/flyer-route-des-fromages_compressed-1.pdf",
+      "https://hal.univ-grenoble-alpes.fr/hal-01549536/document",
+      "https://www.auvergnevolcansancy.com/en/?p=17728",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/Carte-labels-produits.pdf",
+      "https://www.tourisme64.com/ou-trouver-les-meilleurs-fromages-aop-ossau-iraty/",
+      "https://www.elephorm.com/formation/maitriser-le-service-et-les-accords-des-fromages-de-france/le-terroir-et-la-garantie-du-label-aop",
+      "https://presse.filiere-laitiere.fr/download-pdf/63f49ac6811db3cd0e01be4b",
+      "https://www.data.gouv.fr/reuses/fromages",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://presse.filiere-laitiere.fr/assets/cp-cnaol-2025-sia-20250204-pdf-06b6d-ef05e.html?dl=1",
+      "https://presse.filiere-laitiere.fr/download-pdf/6048d383eb65d93f5c1f0476",
+      "https://presse.filiere-laitiere.fr/download-pdf/63f49ac6811db3cd0e01be4b",
+      "https://www.elephorm.com/formation/maitriser-le-service-et-les-accords-des-fromages-de-france/le-terroir-et-la-garantie-du-label-aop",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2017/04/TK20CSR20Les20fromages.pdf",
+      "https://side-ecom-prod-export.cdi.ch/en/9782737387173-atlas-des-fromages-de-france",
+      "https://inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20autres.pdf",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://www.data.gouv.fr/es/datasets/carte-aop-fromage-2-3-cantal-rocamadour-roquefort-aveyron/",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://fpc-dev.cron.cl/articles/carte-des-fromages-de-france-pdf.html",
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://hal.inrae.fr/hal-02664176/document",
+      "https://www.reussir.fr/les-fromages-aop-vont-se-deguster-pendant-trois-jours-place-de-lhotel-de-ville-paris",
+      "https://www.routard.com/contenu-dossier/cid136463-les-routes-des-fromages-en-france.html",
+      "https://www.franceagrimer.fr/content/download/46211/441451?version=5",
+      "https://dubocalalassiette.fr/blog/france-fromages-tours/",
+      "https://www.reussir.fr/chevre/les-fromages-de-chevre-aop-sont-en-pleine-forme",
+      "https://wiki.warframe.com/Xiphos",
+      "https://en.wikipedia.org/wiki/Xiphopelta",
+      "https://arxiv.org/pdf/1610.05217",
+      "https://en.wikipedia.org/wiki/Xiphydriidae",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10618895",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12329526/",
+      "https://www.worldanvil.com/w/nijin-konai-vamizhi/a/darting-ixwahead-species",
+      "https://bmcresnotes.biomedcentral.com/articles/10.1186/1756-0500-5-23/figures/6",
+      "https://citizenwiki.cn/Xiphopod"
+     ],
+     "titres": [
+      "Nous avons 2297 invités et 47 inscrits en ligne",
+      "carte de france labels. janvier 2021",
+      "presse.filiere-laitiere.fr",
+      "ou trouver les meilleurs fromages aop ossau iraty",
+      "\\\"Proche de nos éleveurs proche de vous\\\"",
+      "Ces fromages qui puent la contrefaçon",
+      "presse.filiere-laitiere.fr",
+      "DOSSIER PRESSE reduit",
+      "ac-bordeaux.fr",
+      "cp cnaol 2025 sia 20250204 pdf 06b6d ef05e",
+      "Marché du fromage : AOP sous haute surveillance",
+      "presse.filiere-laitiere.fr",
+      "odr.inrae.fr",
+      "Chiffres cl%C3%A9s laitiers 2017 rectif 2019",
+      "Ces fromages qui puent la contrefaçon",
+      "Aller au contenu principal",
+      "CnaolChiffresCles2016 v4",
+      "Cnaol Chiffres Cles 2019 BD",
+      "carte de france labels. janvier 2021",
+      "ac-bordeaux.fr",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "flyer route des fromages compressed 1",
+      "univ-grenoble-alpes.fr",
+      "La Route des Fromages AOP d'Auvergne",
+      "Carte labels produits",
+      "ou trouver les meilleurs fromages aop ossau iraty",
+      "Chapitre 1 - Leçon 2 Leçon",
+      "presse.filiere-laitiere.fr",
+      "www.data.gouv.fr",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "cp cnaol 2025 sia 20250204 pdf 06b6d ef05e",
+      "presse.filiere-laitiere.fr",
+      "presse.filiere-laitiere.fr",
+      "Chapitre 1 - Leçon 2 Leçon",
+      "ac-bordeaux.fr",
+      "9782737387173 atlas des fromages de france",
+      "201806 %20carte%20des%20AOP%20autres",
+      "carte de france labels. janvier 2021",
+      "carte aop fromage 2 3 cantal rocamadour roquefort aveyron",
+      "carte de france labels. janvier 2021",
+      "Carte Des Fromages De France Pdf",
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "hal.inrae.fr",
+      "Aller au contenu principal",
+      "Les routes des fromages en France",
+      "www.franceagrimer.fr",
+      "Routes des Fromages de France: Guide Ultime pour un Voyage Gourmand",
+      "Aller au contenu principal",
+      "wiki.warframe.com",
+      "Xiphopelta",
+      "Unveiling the Magnetic Structure of VHE SNRs/PWNe with XIPE, the X-ray Imaging-Polarimetry Satellite",
+      "Xiphydriidae",
+      "Bicyclic heterocycle compounds and their uses in therapy",
+      "Molecular arrangements that accompany binding of rice xylanase inhibitor protein OsXIP and the Rhizopus oryzae GH11 xylanase RXyn2",
+      "Darting Ixwahead",
+      "bmcresnotes.biomedcentral.com",
+      "citizenwiki.cn"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web4.jsonl"
+    },
+    {
+     "requete": "site:youtube.com \"Carte des AOP fromagères (Xipirons)\"",
+     "requetes_lancees": [
+      "site:youtube.com \"Carte des AOP fromagères (Xipirons)\""
+     ],
+     "urls": [
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://hal.inrae.fr/hal-02664176/document",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://www.franceagrimer.fr/content/download/46032/document/07%20-%20Etude%20Dynamique%20AOP%20laiti%C3%A8res.pdf",
+      "https://www.lsa-conso.fr/le-fromage-etale-ses-differences-regionales,152640",
+      "https://www.mollat.com/livres/2653261/patrick-merienne-atlas-des-fromages-de-france",
+      "https://www.reussir.fr/agriculture-massif-central/aop",
+      "https://www.reussir.fr/lait/aop-laitieres-jirai-aop-chez-vous-revient-pour-une-saison-2",
+      "https://presse.filiere-laitiere.fr/download-pdf/67f53910f5f9ddd3ad07dbde",
+      "https://presse.filiere-laitiere.fr/download-pdf/6048d383eb65d93f5c1f0476"
+     ],
+     "titres": [
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "hal.inrae.fr",
+      "carte de france labels. janvier 2021",
+      "07%20 %20Etude%20Dynamique%20AOP%20laiti%C3%A8res",
+      "Le fromage étale ses différences régionales",
+      "en savoir plus",
+      "Aller au contenu principal",
+      "Aller au contenu principal",
+      "presse.filiere-laitiere.fr",
+      "presse.filiere-laitiere.fr"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube1.jsonl"
+    },
+    {
+     "requete": "\"Carte des AOP fromagères (Xipirons)\" vidéo youtube",
+     "requetes_lancees": [
+      "\"Carte des AOP fromagères (Xipirons)\" vidéo youtube"
+     ],
+     "urls": [
+      "https://www.inao.gouv.fr/sites/default/files/2024-09/201806_%20carte%20des%20AOP%20produits%20laitiers.pdf",
+      "https://www.reussir.fr/chevre/les-fromages-de-chevre-aop-en-sons-et-en-images",
+      "https://www.inao.gouv.fr/node/32296/printable/pdf",
+      "https://www.reussir.fr/chevre/les-fromages-de-chevre-aop-sont-en-pleine-forme",
+      "https://presse.filiere-laitiere.fr/download-pdf/618b9adb6834cd4f3d0c1d42",
+      "https://hal.inrae.fr/hal-02664176/document",
+      "https://www.lsa-conso.fr/le-fromage-etale-ses-differences-regionales,152640",
+      "https://ent2d.ac-bordeaux.fr/disciplines/hotellerie/wp-content/uploads/sites/46/2021/01/carte_de_france_labels._janvier_2021.pdf",
+      "https://www.franceagrimer.fr/content/download/46032/document/07%20-%20Etude%20Dynamique%20AOP%20laiti%C3%A8res.pdf"
+     ],
+     "titres": [
+      "201806 %20carte%20des%20AOP%20produits%20laitiers",
+      "Aller au contenu principal",
+      "www.inao.gouv.fr",
+      "Aller au contenu principal",
+      "presse.filiere-laitiere.fr",
+      "hal.inrae.fr",
+      "Le fromage étale ses différences régionales",
+      "carte de france labels. janvier 2021",
+      "07%20 %20Etude%20Dynamique%20AOP%20laiti%C3%A8res"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube2.jsonl"
+    }
+   ],
+   "youtube": {
+    "videos": [],
+    "videos_nommant_la_marque": [],
+    "transcriptions": "non mesurées (API YouTube nécessaire)"
+   },
+   "mentions_recherches": 0,
+   "vus_pendant_la_mesure": {},
+   "domaines_tiers": [],
+   "mentions_tiers": 0,
+   "mentions_annuaires": [],
+   "mentions_editoriales": []
+  },
+  {
+   "nom": "CNAOL",
+   "site": "https://www.fromages-aop.com",
+   "domaines": [
+    "fromages-aop.com"
+   ],
+   "recherches": [
+    {
+     "requete": "\"CNAOL\" CNAOL",
+     "requetes_lancees": [
+      "\"CNAOL\" CNAOL"
+     ],
+     "urls": [
+      "https://en.wikipedia.org/wiki/Cyprus_News_Agency",
+      "https://pio.gov.cy/en/news-agencies",
+      "https://statemediamonitor.com/tag/central-news-agency/",
+      "https://nurse.com/nursing-resources/cna-resources",
+      "https://wordnik.com/words/CNA",
+      "https://cnac.ca/co_codes/co_code_guideline.htm",
+      "https://www.waerfa.com/cna-test-2018",
+      "https://focustaiwan.tw/aboutus",
+      "https://cna.org.cy/en/services"
+     ],
+     "titres": [
+      "Cyprus News Agency",
+      "news agencies",
+      "central news agency",
+      "CNA Resources",
+      "wordnik.com",
+      "co code guideline",
+      "cna test 2018",
+      "About Focus Taiwan (CNA English News)",
+      "cna.org.cy"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/web1.jsonl"
+    },
+    {
+     "requete": "CNAOL CNAOL avis",
+     "requetes_lancees": [
+      "CNAOL CNAOL avis"
+     ],
+     "urls": [
+      "https://www.gocivilairpatrol.com/join/member-benefits/travel-discounts/avis-car-rental",
+      "https://en.wikipedia.org/wiki/Avis_1",
+      "https://emplois.ca.indeed.com/cmp/CNA-Insurance/locations",
+      "https://fr.indeed.com/cmp/Cnav/locations/A8",
+      "https://www.za.kayak.com/Avis-Car-hire-North-Canton.AAVIS.39163.cl.ksp",
+      "https://www.boamp.fr/telechargements/FILES/PDF/2024/03/24-26896.pdf",
+      "https://hi.flightaware.com/resources/airport/CYKA/services/Other/AVIS",
+      "https://www.gr.kayak.com/Avis-Ενοικιάσεις-αυτοκινήτων-Μόντρεαλ.AAVIS.6966.cl.ksp",
+      "https://www.boamp.fr/telechargements/FILES/PDF/2024/07/24-88124.pdf"
+     ],
+     "titres": [
+      "avis car rental",
+      "Avis 1",
+      "Page d'accueil",
+      "Page d'accueil",
+      "Book Avis hire cars in North Canton",
+      "www.boamp.fr",
+      "hi.flightaware.com",
+      "Κάντε κράτηση ενοικιαζόμενου αυτοκινήτου από την Avis στο Μόντρεαλ",
+      "www.boamp.fr"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/web2.jsonl"
+    },
+    {
+     "requete": "CNAOL CNAOL presse article blog",
+     "requetes_lancees": [
+      "CNAOL CNAOL presse article blog"
+     ],
+     "urls": [
+      "https://techbullion.com/?p=290031",
+      "https://rsf.org/fr/une-blogueuse-arr%C3%AAt%C3%A9e-pour-avoir-d%C3%A9voil%C3%A9-des-affaires-de-m%C5%93urs-et-de-corruption",
+      "https://lesenjeux.univ-grenoble-alpes.fr/wp-content/uploads/2019/02/06-2011A-Salles.pdf",
+      "https://www.boamp.fr/telechargements/FILES/PDF/2024/07/24-88124.pdf",
+      "https://www.boamp.fr/telechargements/FILES/PDF/2024/03/24-26896.pdf",
+      "https://www.lirmm.fr/~efaure/Papers/2008/nouvelObs.pdf",
+      "https://www.kanpai.fr/blog/complexe-blogueur",
+      "https://www.presse-citron.net/exclusif-le-premier-numero-de-bloghology-premier-magazine-papier-sur-les-blogs/",
+      "https://lishao.expressions.syr.edu/?p=25"
+     ],
+     "titres": [
+      "Business news",
+      "Une blogueuse arrêtée pour avoir dévoilé des affaires de mœurs et de corruption",
+      "06 2011A Salles",
+      "www.boamp.fr",
+      "www.boamp.fr",
+      "lirmm.fr",
+      "Le complexe du blogueur",
+      "exclusif le premier numero de bloghology premier magazine papier sur les blogs",
+      "lishao.expressions.syr.edu"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/web3.jsonl"
+    },
+    {
+     "requete": "CNAOL (CNAOL)",
+     "requetes_lancees": [
+      "CNAOL fromages AOP presse locale",
+      "CNAOL blog guide gourmand fromages d'appellation",
+      "CNAOL office de tourisme fromages AOP route des fromages",
+      "CNAOL Conseil National des Appellations d'Origine Laitières annuaire",
+      "CNAOL LinkedIn Facebook avis"
+     ],
+     "urls": [
+      "https://www.professionfromager.com/salon-virtuel/france/ile-de-france/article/cnaol",
+      "https://www.linkedin.com/company/cnaol",
+      "https://www.reussir.fr/lesmarches/les-aop-laitieres-toujours-prisees-demandent-evoluer",
+      "https://www.youtube.com/channel/UC05tl9Tr_XNyl4FpS6efVhA/videos?cbrd=1",
+      "https://www.village-gourmand.com/guide-fromages-francais",
+      "https://www.biodiversitefromagere.org//salon-virtuel/france/ile-de-france/article/cnaol",
+      "https://en.professionfromager.com/salon-virtuel/france/ile-de-france/article/cnaol?debut_articles=60",
+      "https://www.produits-laitiers-aop.fr/wp-content/uploads/2023/10/Cnaol-Chiffres-Cles-2023-VF.pdf",
+      "https://annuaire-entreprises.data.gouv.fr/entreprise/conseil-national-des-appellations-d-origines-laitieres-cnaol-514642578",
+      "https://institutions-professionnelles.fr/repertoire-fiche/9255-conseil-national-des-appellations-d-origine-laitieres",
+      "https://www.professionfromager.com/salon-virtuel/france/ile-de-france/article/cnaol",
+      "https://www.linkedin.com/company/cnaol",
+      "https://www.lobbyfacts.eu/datacard/conseil-national-des-appellations-dorigine-laiti%C3%A8res?rid=808623045001-06",
+      "https://x.com/AOPlaitieres",
+      "https://www.inao.gouv.fr/en/cnaol-key-figures-2025",
+      "https://www.inao.gouv.fr/en/key-figures-for-dairy-products-2024",
+      "https://www.inao.gouv.fr/node/35670/printable/print",
+      "https://presse.filiere-laitiere.fr/aop-cnaol.html",
+      "https://presse.filiere-laitiere.fr/actualites/laop-festival-fait-son-grand-retour-a-paris-le-rendez-vous-incontournable-des-fromages-beurres-et-creme-aop-da2b7-ef05e.html",
+      "https://www.reussir.fr/lesmarches/fromage-aop-le-cnaol-veut-des-moyens-la-hauteur-des-italiens",
+      "https://www.reussir.fr/articles/les-ventes-de-fromages-aop-au-lait-de-chevre-se-stabilisent-mais-le-cnaol-demande-le",
+      "https://www.linkedin.com/company/cnaol",
+      "https://www.reussir.fr/lesmarches/les-aop-laitieres-toujours-prisees-demandent-evoluer",
+      "https://www.fromagersdefrance.com/actualites/cnaol-les-chiffres-cles-2025/",
+      "https://presse.filiere-laitiere.fr/assets/communique-de-presse-les-fromages-aop-et-igp-un-instant-plaisir-et-evasion-au-coeur-du-confinement-92ef-ef05e.html",
+      "https://defensepaysannedulot.fr/2024/03/01/les-aop-en-quete-dattractivite/",
+      "https://chataigneraie-cantal.com/ou-manger-ou-sortir/la-route-des-fromages-aop-dauvergne/",
+      "https://lavolontepaysanne.fr/route-des-fromages-de-laveyron-220-km-pour-se-regaler/",
+      "https://www.auvergnevolcansancy.com/en/equipement/la-route-des-fromages-aop-dauvergne/",
+      "https://www.fromages-aop-auvergne.com/route-fromages/",
+      "https://www.auvergnevolcansancy.com/en/brochure/route-des-fromages-dauvergne/",
+      "https://www.auvergnerhonealpes-tourisme.com/en/fiches/the-p-d-o-cheese-tour/",
+      "https://www.puydedome-tourisme.com/fr/fiche/equipement/la-route-des-fromages-aop-d-auvergne-aubiere_TFO4616123/",
+      "https://www.routes-touristiques.com/tourisme/gastronomie/auvergne/route-des-fromages-aop-d-auvergne.html",
+      "https://www.auvergnevolcansancy.com/en/equipment/the-dauvergne-aop-cheese-route/",
+      "https://auvergne-alimentaire.com/route-des-fromages-auvergne/",
+      "https://www.linkedin.com/company/cnaol",
+      "https://fr.linkedin.com/posts/cnaol_fromageaop-laitcru-alimentation-activity-7128765758276284416-L2VR?trk=public_profile_like_view",
+      "https://www.linkedin.com/posts/cnaol_aop-la-garantie-dorigine-activity-7040237415155863552-hT0v?trk=public_profile_like_view",
+      "https://fr.linkedin.com/posts/cnaol_pdf-cnaol-chiffres-cl%C3%A9s-2022-produits-activity-7113430713709813760--5De?trk=public_profile_like_view",
+      "https://www.linkedin.com/in/eric-chevalier-17318171/",
+      "https://www.linkedin.com/in/guyl%C3%A8ne-tillard-8bb31085/",
+      "https://fr.linkedin.com/in/c%C3%A9cile-podeur-a415a835a",
+      "https://www.facebook.com/CNANewfoundlandLabrador/",
+      "https://www.linkedin.com/in/alice-manero/",
+      "https://www.facebook.com/AOPbleuduvercorssassenage/videos/suite-assembl%C3%A9e-g%C3%A9n%C3%A9rale-du-cnaol/1888643494552001/"
+     ],
+     "titres": [
+      "Profession Fromager - Cnaol",
+      "Cnaol",
+      "Les AOP laitières, toujours prisées, demandent à évoluer",
+      "CNAOL - AOP laitières - YouTube",
+      "Fromages français : guide des AOP incontournables",
+      "Profession Fromager - Cnaol",
+      "Profession Fromager - Cnaol",
+      "BEURRES CRÈMES CA 284 M € FROMAGES 206 838 T 77,2% au lait cru 8 102 T",
+      "Association CONSEIL NATIONAL DES APPELLATIONS D'ORIGINES LAITIERES (CNAOL) à 75009 PARIS - SIREN 514 642 578",
+      "CONSEIL NATIONAL DES APPELLATIONS D'ORIGINE LAITIÈRES",
+      "Profession Fromager - Cnaol",
+      "Cnaol",
+      "Conseil National des Appellations d'Origine Laitières datacard on lobbyfacts.eu",
+      "AOP laitières_CNAOL (@AOPlaitieres) on X",
+      "The CNAOL presents its 2025 Key Figures for dairy products with PDO and PGI designations",
+      "Découvrez les chiffres-clés des produits laitiers sous AOP ...",
+      "Découvrez les chiffres-clés des produits laitiers sous AOP et IGP en 2024",
+      "AOP-CNAOL - Newsroom La filière laitière",
+      "L’AOP Festival fait son grand retour à Paris - Le rendez-vous incontournable des fromages, beurres et crèmes AOP - Newsroom La filière laitière",
+      "Fromage AOP : le Cnaol veut des moyens à la hauteur des Italiens",
+      "Les ventes de fromages AOP au lait de chèvre se stabilisent mais le Cnaol demande le soutien des consommateurs",
+      "Cnaol",
+      "Les AOP laitières, toujours prisées, demandent à évoluer",
+      "- Cnaol : les chiffres clés 2025",
+      "Communiqué de presse - Les fromages AOP et IGP - un instant plaisir et évasion au cœur du confinement. - Newsroom La filière laitière",
+      "Les AOP en quête d’attractivité",
+      "La Route des Fromages AOP d'Auvergne - Office de tourisme de la Chataigneraie Cantalienne",
+      "Route des fromages de l’Aveyron : 220 km pour se régaler ! - La Volonté Paysanne",
+      "La Route des Fromages AOP d'Auvergne",
+      "La route des fromages AOP d'Auvergne - Association des fromages AOP d'Auvergne",
+      "Route des fromages d'auvergne",
+      "The P.D.O. cheese tour - Auvergne-Rhône-Alpes Tourisme",
+      "La Route des Fromages AOP d'Auvergne",
+      "La Route des Fromages AOP d'Auvergne",
+      "The Auvergne AOP Cheese Route - Auvergne VolcanSancy tourist office",
+      "Discover the route des fromages in Auvergne - Auvergne Alimentaire",
+      "Cnaol",
+      "Cnaol sur LinkedIn : #fromageaop #laitcru #alimentation",
+      "Cnaol on LinkedIn: AOP : La garantie d’origine",
+      "Cnaol on LinkedIn: PDF - Cnaol - Chiffres clés 2022 - Produits laitiers AOP et IGP",
+      "Eric CHEVALIER - Cnaol",
+      "Guylène Tillard - Cnaol",
+      "Cécile PODEUR - Cnaol",
+      "College of the North Atlantic",
+      "Alice Manero - BNIC - Cognac",
+      "Suite Assemblée Générale du CNAOL"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/web4.jsonl"
+    },
+    {
+     "requete": "site:youtube.com \"CNAOL\"",
+     "requetes_lancees": [
+      "site:youtube.com \"CNAOL\""
+     ],
+     "urls": [
+      "https://www.catholicnewsagency.com/news/cna_updates_youtube_channel",
+      "https://www.ewtnnews.com/world/us/cna-updates-youtube-channel",
+      "https://www.catholicnewsagency.com/news/cna_launches_new_design_of_youtube_channel",
+      "https://www.mobilissimo.ro/stiri-despre/cna",
+      "https://vidiq.com/youtube-stats/channel/UC83jt4dlz1Gjl58fzQrrKZg",
+      "https://ncnaapt.org/?p=149",
+      "https://www.g4media.ro/de-ce-nu-poate-reglementa-cna-tot-continutul-video-online-analiza-asociatia-pentru-tehnologie-si-internet-activewatch.html",
+      "https://www.france-enfance-protegee.fr/wp-content/uploads/2025/10/2025_10_02_Organigramme_SG_Site_Internet_CNAOP.pdf",
+      "https://www.e-flux.com/directory/618690/centre-national-de-l-audiovisuel-cna/"
+     ],
+     "titres": [
+      "Jan 4, 2010 / 21:03 pm",
+      "cna updates youtube channel",
+      "CNA launches new design of YouTube channel",
+      "Știri despre: CNA pe Mobilissimo.ro",
+      "CNA Image Thumbnail",
+      "New YouTube NCNAAPT channel",
+      "de ce nu poate reglementa cna tot continutul video online analiza asociatia pentru tehnologie si internet activewatch",
+      "2025 10 02 Organigramme SG Site Internet CNAOP",
+      "Centre national de l'audiovisuel (CNA)"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/youtube1.jsonl"
+    },
+    {
+     "requete": "\"CNAOL\" vidéo youtube",
+     "requetes_lancees": [
+      "\"CNAOL\" vidéo youtube"
+     ],
+     "urls": [
+      "https://www.catholicnewsagency.com/news/cna_launches_new_design_of_youtube_channel",
+      "https://www.catholicnewsagency.com/news/cna_updates_youtube_channel",
+      "https://www.mobilissimo.ro/stiri-diverse/cna-va-controla-ce-urci-pe-youtube-si-alte-platforme-similare",
+      "https://en.wikipedia.org/wiki/CNA_(TV_network)",
+      "https://www.ewtnnews.com/world/us/cna-updates-youtube-channel",
+      "https://en.wikipedia.org/wiki/Comparison_of_video_hosting_services",
+      "https://playtech.ro/2021/cna-va-controla-youtube-ce-arata-proiectul-de-lege-si-cum-va-afecta-toti-utilizatorii/",
+      "https://vidiq.com/youtube-stats/channel/UC83jt4dlz1Gjl58fzQrrKZg",
+      "https://vidiq.com/youtube-stats/channel/@channelnewsasia/"
+     ],
+     "titres": [
+      "CNA launches new design of YouTube channel",
+      "Jan 4, 2010 / 21:03 pm",
+      "CNA va controla ce urci pe YouTube şi alte platforme similare, putând bloca clipuri în ţara noastră (Proiect de lege)",
+      "CNA (TV network)",
+      "cna updates youtube channel",
+      "Comparison of video hosting services",
+      "CNA va controla YouTube: ce arată proiectul de lege și cum va afecta toți utilizatorii",
+      "CNA Image Thumbnail",
+      "See stats like these on every channel you visit"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/cnaol/youtube2.jsonl"
+    }
+   ],
+   "youtube": {
+    "videos": [],
+    "videos_nommant_la_marque": [],
+    "transcriptions": "non mesurées (API YouTube nécessaire)"
+   },
+   "mentions_recherches": 13,
+   "vus_pendant_la_mesure": {
+    "inao.gouv.fr": {
+     "url": "https://www.inao.gouv.fr/content/download/2199/21662/version/1/file/CnaolChiffresCles2016-v4.pdf",
+     "titre": "CnaolChiffresCles2016 v4",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/C01-claude-r2.jsonl"
+    },
+    "produits-laitiers-aop.fr": {
+     "url": "https://www.produits-laitiers-aop.fr/wp-content/uploads/2023/06/Cnaol-Chiffres-Cles-2020_BD-1.pdf",
+     "titre": "Cnaol Chiffres Cles 2020 BD 1",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/C01-claude-r2.jsonl"
+    },
+    "lsa-conso.fr": {
+     "url": "https://www.lsa-conso.fr/conseil-national-des-appellations-d-origine-laitieres-cnaol/annee_2025/",
+     "titre": "annee 2025",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/C02-claude-r1.jsonl"
+    },
+    "odr.inrae.fr": {
+     "url": "https://odr.inrae.fr/intranet/carto_joomla/index.php/ressource/documents/reseau-qualite/3114-cnaol-inao-chiffres-cle-siqo-lait-2017/file",
+     "titre": "odr.inrae.fr",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/C10-claude-r1.jsonl"
+    },
+    "presse.filiere-laitiere.fr": {
+     "url": "https://presse.filiere-laitiere.fr/assets/cp-cnaol-2025-sia-20250204-pdf-06b6d-ef05e.html?dl=1",
+     "titre": "cp cnaol 2025 sia 20250204 pdf 06b6d ef05e",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/C13-claude-r1.jsonl"
+    },
+    "reussir.fr": {
+     "url": "https://www.reussir.fr/agriculture-massif-central/le-cnaol-sur-les-terres-du-saint-nectaire",
+     "titre": "Aller au contenu principal",
+     "fichier": "resultats/carte-aop-fromages/2026-10-28T172703/brut/M03-claude-r2.jsonl"
+    }
+   },
+   "domaines_tiers": [
+    "annuaire-entreprises.data.gouv.fr",
+    "biodiversitefromagere.org",
+    "en.professionfromager.com",
+    "facebook.com",
+    "fr.linkedin.com",
+    "fromagersdefrance.com",
+    "inao.gouv.fr",
+    "linkedin.com",
+    "lsa-conso.fr",
+    "odr.inrae.fr",
+    "presse.filiere-laitiere.fr",
+    "produits-laitiers-aop.fr",
+    "professionfromager.com",
+    "reussir.fr",
+    "x.com"
+   ],
+   "mentions_tiers": 15,
+   "mentions_annuaires": [
+    "annuaire-entreprises.data.gouv.fr",
+    "facebook.com",
+    "fr.linkedin.com",
+    "linkedin.com"
+   ],
+   "mentions_editoriales": [
+    "biodiversitefromagere.org",
+    "en.professionfromager.com",
+    "fromagersdefrance.com",
+    "inao.gouv.fr",
+    "lsa-conso.fr",
+    "odr.inrae.fr",
+    "presse.filiere-laitiere.fr",
+    "produits-laitiers-aop.fr",
+    "professionfromager.com",
+    "reussir.fr",
+    "x.com"
+   ],
+   "site_mesures": {
+    "code_accueil": 0,
+    "schema_types": [],
+    "schema_sameAs": [],
+    "schema_champs": [],
+    "local_business": false,
+    "organization": false,
+    "robots_ia": {
+     "GPTBot": "autorisé",
+     "OAI-SearchBot": "autorisé",
+     "ChatGPT-User": "autorisé",
+     "Google-Extended": "autorisé",
+     "ClaudeBot": "autorisé",
+     "Claude-SearchBot": "autorisé",
+     "PerplexityBot": "autorisé",
+     "CCBot": "autorisé"
+    },
+    "llms_txt": false
+   }
+  },
+  {
+   "nom": "Androuet",
+   "site": "https://www.androuet.com",
+   "domaines": [
+    "androuet.com"
+   ],
+   "recherches": [
+    {
+     "requete": "\"Androuet\" fromagerie",
+     "requetes_lancees": [
+      "\"Androuet\" fromagerie"
+     ],
+     "urls": [
+      "https://mapstr.com/place/YYQOg5x7j7g",
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://mapstr.com/place/jeKVXEJd5ig",
+      "https://www.118712.fr/professionnels/X0ZUX1BWHwM",
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://androuet.com/en/the-producers-of-maison-androuet/",
+      "https://www.pariszigzag.fr/?p=33036",
+      "https://www.pariszigzag.fr/sortir-paris/meilleurs-fromagers-paris/",
+      "https://www.gessato.com/map_listing/fromager-androuet/",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html"
+     ],
+     "titres": [
+      "mapstr.com",
+      "Logo ANDROUET",
+      "mapstr.com",
+      "Afficher le n°",
+      "fromager androuet terrasse 6161",
+      "The producers of Maison Androuet",
+      "Les meilleurs fromagers de Paris",
+      "Les meilleurs fromagers de Paris",
+      "Fromager Androuet",
+      "Accéder au contenu principal"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/web1.jsonl"
+    },
+    {
+     "requete": "Androuet fromagerie avis",
+     "requetes_lancees": [
+      "Androuet fromagerie avis"
+     ],
+     "urls": [
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://fr.indeed.com/cmp/Androuet/reviews",
+      "https://fr.gaultmillau.com/fr/artisans/androuet-78000",
+      "https://www.pariszigzag.fr/sortir-paris/meilleurs-fromagers-paris/",
+      "https://www.118712.fr/professionnels/X0ZUX1BWHwM",
+      "https://www.gessato.com/map_listing/fromager-androuet/",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html",
+      "https://www.rue-mouffetard.com/androuet-cheese-shop-complete-guide",
+      "https://www.pariszigzag.fr/?p=33036"
+     ],
+     "titres": [
+      "Logo ANDROUET",
+      "fromager androuet terrasse 6161",
+      "Logo ANDROUET",
+      "androuet 78000",
+      "Les meilleurs fromagers de Paris",
+      "Afficher le n°",
+      "Fromager Androuet",
+      "Accéder au contenu principal",
+      "Rue Mouffetard",
+      "Les meilleurs fromagers de Paris"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/web2.jsonl"
+    },
+    {
+     "requete": "Androuet fromagerie presse article blog",
+     "requetes_lancees": [
+      "Androuet fromagerie presse article blog"
+     ],
+     "urls": [
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html",
+      "https://www.androuet.com/A%20family%20story-1-histoire.html",
+      "https://androuet.com/en/the-producers-of-maison-androuet/",
+      "https://doeatbetterexperience.com/de/blog/beste-kaeseladen-paris/",
+      "https://www.118712.fr/professionnels/X0ZUX1BWHwM",
+      "https://fr.gaultmillau.com/fr/artisans/androuet-78000",
+      "https://www.pariszigzag.fr/?p=33036",
+      "https://www.pariszigzag.fr/sortir-paris/meilleurs-fromagers-paris/"
+     ],
+     "titres": [
+      "Logo ANDROUET",
+      "Accéder au contenu principal",
+      "Our background - A family story",
+      "The producers of Maison Androuet",
+      "Beste Käseläden in Paris: Der Insider-Guide für 2026",
+      "Afficher le n°",
+      "androuet 78000",
+      "Les meilleurs fromagers de Paris",
+      "Les meilleurs fromagers de Paris"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/web3.jsonl"
+    },
+    {
+     "requete": "Androuet (fromagerie)",
+     "requetes_lancees": [
+      "Androuet fromagerie article presse locale",
+      "Androuet fromagerie blog guide gourmand",
+      "Androuet fromagerie office de tourisme",
+      "Androuet fromagerie annuaire adresse horaires",
+      "Androuet fromagerie avis Tripadvisor Facebook Instagram"
+     ],
+     "urls": [
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html",
+      "https://fr.gaultmillau.com/fr/artisans/androuet-78000",
+      "https://www.gessato.com/map_listing/fromager-androuet/",
+      "https://fr.gaultmillau.com/fr/artisans/la-fromagerie-d-annabelle",
+      "https://androuet.com/?p=67467",
+      "https://mapstr.com/place/YYQOg5x7j7g",
+      "https://parisbymouth.com/category/paris-shops/paris-cheese-shops/",
+      "https://www.56paris.com/where-to-buy-the-best-french-cheese-in-paris/",
+      "https://tasteoffrancemag.com/featured/henri-androuet-the-man-who-brought-french-cheese-to-the-world/",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html",
+      "https://forums.egullet.org/topic/77005-androuet",
+      "https://mapstr.com/place/YYQOg5x7j7g",
+      "https://www.parisgourmand.com/idees-cadeaux/coffrets-cadeaux-androuet.html",
+      "https://mapstr.com/place/jeKVXEJd5ig",
+      "https://doeatbetterexperience.com/de/blog/beste-kaeseladen-paris/",
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://www.androuet.com/A%20family%20story-1-histoire.html",
+      "https://lefooding.com/commerces/la-fromagerie-dannabelle",
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://www.118712.fr/professionnels/X0ZUX1BWHwM",
+      "https://www.118712.fr/professionnels/X0FQV1JTHAQ",
+      "https://vpstats.vinepair.com/articles/five-best-paris-cheese-shops/",
+      "https://vinepair.com/articles/five-best-paris-cheese-shops",
+      "https://fr.gaultmillau.com/fr/artisans/androuet-78000",
+      "https://www.androuet.com/A%20family%20story-1-histoire.html",
+      "https://tasteoffrancemag.com/featured/henri-androuet-the-man-who-brought-french-cheese-to-the-world/",
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://www.118712.fr/professionnels/X0ZUX1BWHwM",
+      "https://fr.indeed.com/cmp/Androuet",
+      "https://www.118712.fr/professionnels/X0FQV1JTHAQ",
+      "https://mapstr.com/place/jeKVXEJd5ig",
+      "https://doeatbetterexperience.com/fr/blog/meilleures-fromageries-paris/",
+      "https://www.au-magasin.fr/75007-paris-7e/androuet-194681.html",
+      "https://www.118000.fr/v_equeurdreville-hainneville_50/c_fromagerie-detail/1",
+      "https://www.118000.fr/v_equeurdreville-hainneville_50/c_fromagerie-detail",
+      "https://parisbymouth.com/androuet/",
+      "https://fr.gaultmillau.com/fr/artisans/androuet-78000",
+      "https://doeatbetterexperience.com/fr/blog/meilleures-fromageries-paris/",
+      "https://www.parisgourmand.com/boutiques-gourmandes/androuet-fromager-affineur.html",
+      "https://www.justacote.com/paris-75017/fromagerie/fromager-androuet-terrasse-6161.htm",
+      "https://mapstr.com/place/YYQOg5x7j7g",
+      "https://spainfoodsherpas.com/?p=46",
+      "https://androuet.com/en/the-producers-of-maison-androuet/",
+      "https://fr.indeed.com/cmp/Androuet"
+     ],
+     "titres": [
+      "fromager androuet terrasse 6161",
+      "Accéder au contenu principal",
+      "androuet 78000",
+      "Fromager Androuet",
+      "Logo Gault&Millau",
+      "A history and expertise",
+      "mapstr.com",
+      "paris cheese shops",
+      "where to buy the best french cheese in paris",
+      "Henri Androuët – the man who brought French cheese to the world",
+      "Accéder au contenu principal",
+      "Jump to content",
+      "mapstr.com",
+      "Accéder au contenu principal",
+      "mapstr.com",
+      "Beste Käseläden in Paris: Der Insider-Guide für 2026",
+      "Logo ANDROUET",
+      "Our background - A family story",
+      "la fromagerie dannabelle",
+      "Logo ANDROUET",
+      "fromager androuet terrasse 6161",
+      "Afficher le n°",
+      "Afficher le n°",
+      "five best paris cheese shops",
+      "five best paris cheese shops",
+      "androuet 78000",
+      "Our background - A family story",
+      "Henri Androuët – the man who brought French cheese to the world",
+      "fromager androuet terrasse 6161",
+      "Afficher le n°",
+      "Logo ANDROUET",
+      "Afficher le n°",
+      "mapstr.com",
+      "Meilleures fromageries de Paris : le guide des experts locaux",
+      "Androuet Paris 7e (37, Rue De Verneuil)",
+      "Fromagerie (détail) à Équeurdreville-Hainneville. Adresse, horaires d’ouverture, téléphone",
+      "Fromagerie (détail) à Équeurdreville-Hainneville. Adresse, horaires d’ouverture, téléphone",
+      "parisbymouth.com",
+      "androuet 78000",
+      "Meilleures fromageries de Paris : le guide des experts locaux",
+      "Accéder au contenu principal",
+      "fromager androuet terrasse 6161",
+      "mapstr.com",
+      "spainfoodsherpas.com",
+      "The producers of Maison Androuet",
+      "Logo ANDROUET"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/web4.jsonl"
+    },
+    {
+     "requete": "site:youtube.com \"Androuet\"",
+     "requetes_lancees": [
+      "site:youtube.com \"Androuet\""
+     ],
+     "urls": [
+      "https://www.thetvdb.com/series/84095-show/episodes/5001265",
+      "https://www.famsf.org/index.php/artworks/petites-grotesques",
+      "https://ackland.emuseum.com/objects/18436/plate-14-of-livre-de-grotesques",
+      "https://ackland.emuseum.com/objects/18435/plate-9-of-livre-de-grotesques",
+      "https://luna.shu.ac.uk/luna/servlet/view/all/who/DU+CERCEAU%2C+Jean+Androuet/where/Fontainebleau%2C+Seine-et-Marne/FRANCE",
+      "https://www.rijksmuseum.nl/en/collection/object/Boog--1a47b7cd79c443151df9d7e180e5cc18",
+      "https://www.rijksmuseum.nl/en/collection/object/Deur--369b956572cb5c72e1cae88d1c4df1cd",
+      "https://www.francetvpro.fr/contenu-de-presse/64375662",
+      "https://thetvdb.com/people/8843730-melchior-derouet",
+      "https://data.bnf.fr/16573867/arnaud_derouet/fr.pdf"
+     ],
+     "titres": [
+      "www.thetvdb.com",
+      "petites grotesques",
+      "Plate 14 of Livre De Grotesques",
+      "Plate 9 of Livre De Grotesques",
+      "luna.shu.ac.uk",
+      "Boog  1a47b7cd79c443151df9d7e180e5cc18",
+      "Deur  369b956572cb5c72e1cae88d1c4df1cd",
+      "Communiqué de presse du 09/01/2024",
+      "Toggle navigation",
+      "data.bnf.fr"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/youtube1.jsonl"
+    },
+    {
+     "requete": "\"Androuet\" vidéo youtube",
+     "requetes_lancees": [
+      "\"Androuet\" vidéo youtube"
+     ],
+     "urls": [
+      "https://en.wikipedia.org/wiki/Gilles_Andruet",
+      "https://collabstr.com/andranosfagus",
+      "https://fr.vikidia.org/wiki/Andy_Raconte",
+      "https://comeup.com/fr/@aymarrogatien",
+      "https://www.rtbf.be/article/andre-demarteau-ne-comprend-rien-a-tiktok-l-algorithme-on-dirait-qu-il-est-schizophrene-11452612",
+      "https://canva.com/fr_fr/montage-video/youtube/",
+      "https://data.bnf.fr/12337038/andre_triverio/fr.pdf",
+      "https://youtubecreator-fr.googleblog.com/2017/04",
+      "https://vidiq.com/youtube-stats/channel/UCM_laduBuDBkFpqJ8sJI_yQ"
+     ],
+     "titres": [
+      "Gilles Andruet",
+      "Promote with Andranos (@andranosfagus) | Instagram, TikTok & YouTube Influencer | Collabstr",
+      "Andy Raconte",
+      "Rogatien Aymar",
+      "andre demarteau ne comprend rien a tiktok l algorithme on dirait qu il est schizophrene 11452612",
+      "Éditeur de vidéos YouTube",
+      "data.bnf.fr",
+      "youtubecreator-fr.googleblog.com",
+      "Kan Andrey Image Thumbnail"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/androuet/youtube2.jsonl"
+    }
+   ],
+   "youtube": {
+    "videos": [],
+    "videos_nommant_la_marque": [],
+    "transcriptions": "non mesurées (API YouTube nécessaire)"
+   },
+   "mentions_recherches": 11,
+   "vus_pendant_la_mesure": {},
+   "domaines_tiers": [
+    "au-magasin.fr",
+    "forums.egullet.org",
+    "fr.gaultmillau.com",
+    "fr.indeed.com",
+    "gessato.com",
+    "justacote.com",
+    "luna.shu.ac.uk",
+    "parisbymouth.com",
+    "parisgourmand.com",
+    "rue-mouffetard.com",
+    "tasteoffrancemag.com"
+   ],
+   "mentions_tiers": 11,
+   "mentions_annuaires": [
+    "justacote.com"
+   ],
+   "mentions_editoriales": [
+    "au-magasin.fr",
+    "forums.egullet.org",
+    "fr.gaultmillau.com",
+    "fr.indeed.com",
+    "gessato.com",
+    "luna.shu.ac.uk",
+    "parisbymouth.com",
+    "parisgourmand.com",
+    "rue-mouffetard.com",
+    "tasteoffrancemag.com"
+   ],
+   "site_mesures": {
+    "code_accueil": 200,
+    "schema_types": [
+     "Organization",
+     "WebSite"
+    ],
+    "schema_sameAs": [
+     "https://www.facebook.com/maison.androuet/",
+     "https://www.instagram.com/maison_androuet/",
+     "https://www.linkedin.com/company/androuet-ma%C3%AEtre-fromager/",
+     "https://www.youtube.com/@androuet91"
+    ],
+    "schema_champs": [
+     "logo"
+    ],
+    "local_business": false,
+    "organization": true,
+    "robots_ia": {
+     "GPTBot": "autorisé",
+     "OAI-SearchBot": "autorisé",
+     "ChatGPT-User": "autorisé",
+     "Google-Extended": "autorisé",
+     "ClaudeBot": "autorisé",
+     "Claude-SearchBot": "autorisé",
+     "PerplexityBot": "autorisé",
+     "CCBot": "autorisé"
+    },
+    "llms_txt": true
+   }
+  },
+  {
+   "nom": "Les Routes du Comté",
+   "site": "https://www.comte.com",
+   "domaines": [
+    "comte.com"
+   ],
+   "recherches": [
+    {
+     "requete": "\"Les Routes du Comté\" producteurs",
+     "requetes_lancees": [
+      "\"Les Routes du Comté\" producteurs"
+     ],
+     "urls": [
+      "https://bucketlistjourney.net/comte-cheese-fromage-in-france/",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2011",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2008",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://www.jura-tourism.com/?p=713",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.routes-touristiques.com/tourisme/gastronomie/franche-comte/route-du-comte-39.html",
+      "https://rephonic.com/podcasts/sur-les-routes-du-comte"
+     ],
+     "titres": [
+      "Comté Cheese Route: A Fromage Road Trip Through Eastern France",
+      "dossier de presse routes du comte 2011",
+      "dossier de presse routes du comte 2008",
+      "Pour partir sur les Routes du Comté en 2013",
+      "dossier de presse routes du comte 2010",
+      "www.jura tourism",
+      "dossier de presse routes du comte 2012",
+      "route du comte 39",
+      "sur les routes du comte"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/web1.jsonl"
+    },
+    {
+     "requete": "Les Routes du Comté producteurs avis",
+     "requetes_lancees": [
+      "Les Routes du Comté producteurs avis"
+     ],
+     "urls": [
+      "https://comte.com/documents/les-nouvelles-du-comte-n91-automne-2015",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2011",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2008",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://www.jura-tourism.com/?p=713",
+      "https://bucketlistjourney.net/comte-cheese-fromage-in-france/",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2007",
+      "https://rephonic.com/podcasts/sur-les-routes-du-comte"
+     ],
+     "titres": [
+      "les nouvelles du comte n91 automne 2015",
+      "dossier de presse routes du comte 2011",
+      "dossier de presse routes du comte 2008",
+      "dossier de presse routes du comte 2010",
+      "www.jura tourism",
+      "Comté Cheese Route: A Fromage Road Trip Through Eastern France",
+      "Pour partir sur les Routes du Comté en 2013",
+      "dossier de presse routes du comte 2012",
+      "dossier de presse routes du comte 2007",
+      "sur les routes du comte"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/web2.jsonl"
+    },
+    {
+     "requete": "Les Routes du Comté producteurs presse article blog",
+     "requetes_lancees": [
+      "Les Routes du Comté producteurs presse article blog"
+     ],
+     "urls": [
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2007",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://comte.com/documents/les-nouvelles-du-comte-n91-automne-2015",
+      "https://www.jura-tourism.com/?p=713",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://rephonic.com/podcasts/sur-les-routes-du-comte",
+      "https://www.routes-touristiques.com/tourisme/gastronomie/franche-comte/route-du-comte-39.html",
+      "https://www.macommune.info/zoom-sur-le-comte"
+     ],
+     "titres": [
+      "dossier de presse routes du comte 2010",
+      "dossier de presse routes du comte 2007",
+      "dossier de presse routes du comte 2012",
+      "les nouvelles du comte n91 automne 2015",
+      "www.jura tourism",
+      "Pour partir sur les Routes du Comté en 2013",
+      "sur les routes du comte",
+      "route du comte 39",
+      "Zoom sur le Comté"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/web3.jsonl"
+    },
+    {
+     "requete": "Les Routes du Comté (producteurs)",
+     "requetes_lancees": [
+      "\"Les Routes du Comté\" producteurs presse locale",
+      "\"Routes du Comté\" producteurs blog gourmand guide",
+      "\"Routes du Comté\" office de tourisme producteurs",
+      "\"Les Routes du Comté\" annuaire producteurs",
+      "\"Les Routes du Comté\" avis facebook instagram"
+     ],
+     "urls": [
+      "https://www.jura-tourism.com/?p=713",
+      "https://ddg.wcroc.umn.edu/?p=9439",
+      "https://ddg.wcroc.umn.edu/tag/rankin",
+      "https://ddg.wcroc.umn.edu/?p=17063",
+      "https://live.aacr.org/biggestnews-0021/franklin-county-free-press-your-ultimate-source-for-local-news-and-updates.html",
+      "https://gis.indot.in.gov/ro/rest/services/DOT/CADStreetAnno_Layers/MapServer/7/iteminfo?f=pjson",
+      "https://history.santacruzpl.org/omeka/items/show/83168",
+      "https://asset.library.wisc.edu/1711.dl/2KCTDQ6ST4KP28H/E/file-3cef4.pdf?dl",
+      "https://live.aacr.org/biggestnews-0030/ford-county-chronicle-your-ultimate-guide-to-local-news-and-beyond.html",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://www.jura-tourism.com/?p=713",
+      "https://www.routard.com/contenu-dossier/cid136463-les-routes-des-fromages-en-france.html",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2008",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2011",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.routes-touristiques.com/tourisme/gastronomie/franche-comte/route-du-comte-39.html",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2007",
+      "https://www.jura-tourism.com/?p=713",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://www.jura-tourism.com/?p=1241677",
+      "https://www.komoot.com/guide/1136437/mtb-routes-rond-la-comte",
+      "https://www.komoot.com/guide/1136437/percursos-de-btt-em-torno-de-la-comte",
+      "https://www.komoot.com/guide/1136438/road-cycling-routes-around-la-comte",
+      "https://www.komoot.com/guide/1125796/road-cycling-routes-around-courcelles-le-comte",
+      "https://www.komoot.com/guide/1125796/trasy-na-rower-szosowy-woko-courcelles-le-comte",
+      "https://comte.com/documents/les-nouvelles-du-comte-n91-automne-2015",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.jura-tourism.com/?p=713",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2007",
+      "https://rephonic.com/podcasts/sur-les-routes-du-comte",
+      "https://ottertailcounty.gov/fr/roads-transportation/",
+      "https://catalog.data.gov/dataset/county-road-almanac-reports",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2008",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2011",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2007",
+      "https://www.jura-tourism.com/?p=713",
+      "https://www.macommune.info/pour-partir-sur-les-routes-du-comte-en-2013-83447",
+      "https://www.macommune.info/les-66-etapes-sur-les-routes-du-comte",
+      "https://www.macommune.info/zoom-sur-le-comte"
+     ],
+     "titres": [
+      "www.jura tourism",
+      "ddg.wcroc.umn.edu",
+      "8+ Rankin County News Paper: Local Updates",
+      "8+ Your Branch County Local News Today: Updates & More",
+      "Franklin County Free Press: Your Ultimate Source For Local News And Updates",
+      "gis.indot.in.gov",
+      "$1 million for roads in county's hands",
+      "file 3cef4",
+      "Ford County Chronicle: Your Ultimate Guide To Local News And Beyond",
+      "Pour partir sur les Routes du Comté en 2013",
+      "www.jura tourism",
+      "Les routes des fromages en France",
+      "dossier de presse routes du comte 2008",
+      "dossier de presse routes du comte 2011",
+      "dossier de presse routes du comte 2012",
+      "route du comte 39",
+      "dossier de presse routes du comte 2010",
+      "dossier de presse routes du comte 2007",
+      "www.jura tourism",
+      "dossier de presse routes du comte 2012",
+      "dossier de presse routes du comte 2010",
+      "Le Chalet du Comté",
+      "mtb routes rond la comte",
+      "percursos de btt em torno de la comte",
+      "road cycling routes around la comte",
+      "road cycling routes around courcelles le comte",
+      "trasy na rower szosowy woko courcelles le comte",
+      "les nouvelles du comte n91 automne 2015",
+      "dossier de presse routes du comte 2010",
+      "dossier de presse routes du comte 2012",
+      "www.jura tourism",
+      "Pour partir sur les Routes du Comté en 2013",
+      "dossier de presse routes du comte 2007",
+      "sur les routes du comte",
+      "Routes et transports",
+      "County Road Almanac Reports",
+      "dossier de presse routes du comte 2008",
+      "dossier de presse routes du comte 2012",
+      "dossier de presse routes du comte 2010",
+      "dossier de presse routes du comte 2011",
+      "dossier de presse routes du comte 2007",
+      "www.jura tourism",
+      "Pour partir sur les Routes du Comté en 2013",
+      "Les 66 étapes sur les routes du Comté…",
+      "Zoom sur le Comté"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/web4.jsonl"
+    },
+    {
+     "requete": "site:youtube.com \"Les Routes du Comté\"",
+     "requetes_lancees": [
+      "site:youtube.com \"Les Routes du Comté\""
+     ],
+     "urls": [
+      "https://rephonic.com/podcasts/sur-les-routes-du-comte",
+      "https://www.jura-tourism.com/?p=713",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.macommune.info/sur-les-pas-de-moncomte-75301",
+      "https://www.komoot.com/guide/1136437/mtb-trails-around-la-comte",
+      "https://www.routes-touristiques.com/tourisme/gastronomie/franche-comte/route-du-comte-39.html",
+      "https://www.komoot.com/guide/1136437/mtb-routes-rond-la-comte",
+      "https://www.komoot.com/guide/1136437/percursos-de-btt-em-torno-de-la-comte"
+     ],
+     "titres": [
+      "sur les routes du comte",
+      "www.jura tourism",
+      "dossier de presse routes du comte 2010",
+      "dossier de presse routes du comte 2012",
+      "Sur les pas de mon...Comté",
+      "mtb trails around la comte",
+      "route du comte 39",
+      "mtb routes rond la comte",
+      "percursos de btt em torno de la comte"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/youtube1.jsonl"
+    },
+    {
+     "requete": "\"Les Routes du Comté\" vidéo youtube",
+     "requetes_lancees": [
+      "\"Les Routes du Comté\" vidéo youtube"
+     ],
+     "urls": [
+      "https://www.jura-tourism.com/?p=713",
+      "https://comte.com/documents/dossier-de-presse-routes-du-comte-2012",
+      "https://www.comte.com/documents/dossier-de-presse-routes-du-comte-2010",
+      "https://ottertailcounty.gov/fr/roads-transportation/",
+      "https://coverr.co/fr/stock-video-footage/routes",
+      "https://coverr.co/fr/stock-video-footage/route-du-pays",
+      "https://coverr.co/fr/stock-video-footage/la-route",
+      "https://coverr.co/fr/stock-video-footage/route-de-montagne",
+      "https://www.waze.com/discuss/t/fermetures-de-route-a-ajouter-sur-waze-montee-du-comte-et-avenue-forest-25-29-novembre/361652"
+     ],
+     "titres": [
+      "www.jura tourism",
+      "dossier de presse routes du comte 2012",
+      "dossier de presse routes du comte 2010",
+      "Routes et transports",
+      "coverr.co",
+      "route du pays",
+      "la route",
+      "route de montagne",
+      "Road closures to add on Waze: Montée du Comté and Avenue Forest (November 25-29)"
+     ],
+     "brut": "signaux/carte-aop-fromages/2026-10-28T180240/brut/les-routes-du-comt/youtube2.jsonl"
+    }
+   ],
+   "youtube": {
+    "videos": [],
+    "videos_nommant_la_marque": [],
+    "transcriptions": "non mesurées (API YouTube nécessaire)"
+   },
+   "mentions_recherches": 4,
+   "vus_pendant_la_mesure": {},
+   "domaines_tiers": [
+    "komoot.com",
+    "macommune.info",
+    "rephonic.com",
+    "routes-touristiques.com"
+   ],
+   "mentions_tiers": 4,
+   "mentions_annuaires": [],
+   "mentions_editoriales": [
+    "komoot.com",
+    "macommune.info",
+    "rephonic.com",
+    "routes-touristiques.com"
+   ],
+   "site_mesures": {
+    "code_accueil": 200,
+    "schema_types": [
+     "BreadcrumbList",
+     "EntryPoint",
+     "ListItem",
+     "PropertyValueSpecification",
+     "ReadAction",
+     "SearchAction",
+     "WebPage",
+     "WebSite"
+    ],
+    "schema_sameAs": [],
+    "schema_champs": [],
+    "local_business": false,
+    "organization": false,
+    "robots_ia": {
+     "GPTBot": "autorisé",
+     "OAI-SearchBot": "autorisé",
+     "ChatGPT-User": "autorisé",
+     "Google-Extended": "autorisé",
+     "ClaudeBot": "autorisé",
+     "Claude-SearchBot": "autorisé",
+     "PerplexityBot": "autorisé",
+     "CCBot": "autorisé"
+    },
+    "llms_txt": false
+   }
+  }
+ ]
+}

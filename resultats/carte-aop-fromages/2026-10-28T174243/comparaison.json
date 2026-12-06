@@ -1,0 +1,405 @@
+{
+ "A": "2026-10-28T172703",
+ "B": "2026-10-28T174243",
+ "controles": {
+  "memes_questions_mot_pour_mot": true,
+  "memes_moteurs": true,
+  "memes_repetitions": true,
+  "memes_ids_de_reponses": true,
+  "dates_differentes": true
+ },
+ "comparable": true,
+ "taux_par_moteur": {
+  "claude": {
+   "A": 0,
+   "B": 0
+  }
+ },
+ "requetes_au_meme_taux": "24/24",
+ "par_requete": [
+  {
+   "requete_id": "M01",
+   "moteur": "claude",
+   "A": 100,
+   "B": 100,
+   "premiers_A": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "elephorm.com"
+   ],
+   "premiers_B": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "elephorm.com"
+   ]
+  },
+  {
+   "requete_id": "M02",
+   "moteur": "claude",
+   "A": 100,
+   "B": 100,
+   "premiers_A": [
+    "assemblee-nationale.fr",
+    "reussir.fr",
+    "routard.com"
+   ],
+   "premiers_B": [
+    "inao.gouv.fr",
+    "routard.com",
+    "data.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "M03",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "idf.chambre-agriculture.fr"
+   ],
+   "premiers_B": [
+    "data.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "C01",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "dubocalalassiette.fr",
+    "marques-de-france.fr",
+    "reussir.fr"
+   ],
+   "premiers_B": [
+    "marques-de-france.fr",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "C02",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "lsa-conso.fr",
+    "pleinchamp.com",
+    "inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "pleinchamp.com",
+    "lsa-conso.fr",
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "C03",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "guide-du-paysbasque.com",
+    "routard.com",
+    "ossau-iraty.fr"
+   ]
+  },
+  {
+   "requete_id": "C04",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "ent2d.ac-bordeaux.fr"
+   ],
+   "premiers_B": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "C05",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr"
+   ],
+   "premiers_B": [
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr"
+   ]
+  },
+  {
+   "requete_id": "C06",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "inao.gouv.fr",
+    "jura-tourism.com",
+    "inc-conso.fr"
+   ],
+   "premiers_B": [
+    "jura-tourism.com",
+    "routard.com",
+    "macommune.info"
+   ]
+  },
+  {
+   "requete_id": "C07",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "tourisme-occitanie.com",
+    "fr.gaultmillau.com",
+    "sheridanscheesemongers.com"
+   ],
+   "premiers_B": [
+    "sheridanscheesemongers.com",
+    "promocatalogues.fr",
+    "openig-geotrek-pnrgca.ataraxie.fr"
+   ]
+  },
+  {
+   "requete_id": "C08",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "extranet.inao.gouv.fr",
+    "dairy-products-from-france.com",
+    "Reblochon de Savoie AOP."
+   ],
+   "premiers_B": [
+    "extranet.inao.gouv.fr",
+    "croq-kilos.com",
+    "alti-mag.com"
+   ]
+  },
+  {
+   "requete_id": "C09",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "C10",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "reussir.fr",
+    "france.fr",
+    "inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "reussir.fr",
+    "france.fr",
+    "agra.fr"
+   ]
+  },
+  {
+   "requete_id": "C11",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "marques-de-france.fr",
+    "inao.gouv.fr",
+    "smart.rennes.hub.inrae.fr"
+   ],
+   "premiers_B": [
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "memoireonline.com"
+   ]
+  },
+  {
+   "requete_id": "C12",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "blw.admin.ch",
+    "slate.fr",
+    "extranet.inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "blw.admin.ch",
+    "macommune.info",
+    "slate.fr"
+   ]
+  },
+  {
+   "requete_id": "C13",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "produits-laitiers-aop.fr",
+    "presse.filiere-laitiere.fr",
+    "L'INAO"
+   ],
+   "premiers_B": [
+    "inao.gouv.fr",
+    "reussir.fr",
+    "produits-laitiers-aop.fr"
+   ]
+  },
+  {
+   "requete_id": "C14",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "ossau-iraty.fr",
+    "tourisme64.com",
+    "routard.com"
+   ],
+   "premiers_B": [
+    "ossau-iraty.fr",
+    "tourisme64.com",
+    "Repérer les producteurs"
+   ]
+  },
+  {
+   "requete_id": "C15",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "fromagerie-du-chateau.com",
+    "Fromagerie du Château",
+    "pagesjaunes.fr"
+   ],
+   "premiers_B": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ]
+  },
+  {
+   "requete_id": "C16",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "jura-tourism.com",
+    "bac-pro-csr-63.webself.net",
+    "Bleu de Gex"
+   ],
+   "premiers_B": [
+    "Crémant du Jura",
+    "Poulsard",
+    "jura-tourism.com"
+   ]
+  },
+  {
+   "requete_id": "K01",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "synonyme-du-mot.com",
+    "alti-mag.com",
+    "Races de vaches"
+   ],
+   "premiers_B": [
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "extranet.inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "K02",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "ariegepyrenees.com",
+    "reussir.fr",
+    "slate.fr"
+   ],
+   "premiers_B": [
+    "fromagerie-du-chateau.com",
+    "touslesprix.com",
+    "rcf.fr"
+   ]
+  },
+  {
+   "requete_id": "K03",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "alti-mag.com",
+    "paperjam.lu",
+    "extranet.inao.gouv.fr"
+   ],
+   "premiers_B": [
+    "alti-mag.com",
+    "paperjam.lu",
+    "extranet.inao.gouv.fr"
+   ]
+  },
+  {
+   "requete_id": "K04",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "inao.gouv.fr",
+    "data.gouv.fr",
+    "apps.apple.com"
+   ],
+   "premiers_B": [
+    "INAO",
+    "produits-laitiers-aop.fr",
+    "agriculture.ec.europa.eu"
+   ]
+  },
+  {
+   "requete_id": "K05",
+   "moteur": "claude",
+   "A": 0,
+   "B": 0,
+   "premiers_A": [
+    "extranet.inao.gouv.fr",
+    "fromages-aop.com",
+    "lebasic.com"
+   ],
+   "premiers_B": [
+    "extranet.inao.gouv.fr",
+    "lebasic.com",
+    "presse.filiere-laitiere.fr"
+   ]
+  }
+ ]
+}

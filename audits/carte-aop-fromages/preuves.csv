@@ -1,0 +1,218 @@
+renvoi,affirmation,reponse_ou_fichier,fichier_brut
+1,Claude (recherche web) : citée spontanément 0/66,,
+2,INAO,M03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r1.jsonl
+2,INAO,M03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r2.jsonl
+2,INAO,M03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r3.jsonl
+2,INAO,C01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r1.jsonl
+2,INAO,C02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r1.jsonl
+2,INAO,C02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r2.jsonl
+2,INAO,C03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r2.jsonl
+2,INAO,C03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r3.jsonl
+2,INAO,C04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r1.jsonl
+2,INAO,C04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r2.jsonl
+2,INAO,C04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r3.jsonl
+2,INAO,C05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r1.jsonl
+2,INAO,C06-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r1.jsonl
+2,INAO,C06-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r3.jsonl
+2,INAO,C08-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r1.jsonl
+2,INAO,C08-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r2.jsonl
+2,INAO,C08-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r3.jsonl
+2,INAO,C09-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r1.jsonl
+2,INAO,C09-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r2.jsonl
+2,INAO,C09-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r3.jsonl
+2,INAO,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+2,INAO,C10-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r3.jsonl
+2,INAO,C11-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r1.jsonl
+2,INAO,C11-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r3.jsonl
+2,INAO,C12-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r1.jsonl
+2,INAO,C12-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r2.jsonl
+2,INAO,C13-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r1.jsonl
+2,INAO,C13-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r2.jsonl
+2,INAO,C13-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r3.jsonl
+2,INAO,K01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r2.jsonl
+2,INAO,K01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r3.jsonl
+2,INAO,K03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r1.jsonl
+2,INAO,K04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r1.jsonl
+2,INAO,K04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r2.jsonl
+2,INAO,K04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r3.jsonl
+2,INAO,K05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r1.jsonl
+2,INAO,K05-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r2.jsonl
+2,INAO,K05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r3.jsonl
+3,inao.gouv.fr,M03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r1.jsonl
+3,inao.gouv.fr,M03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r2.jsonl
+3,inao.gouv.fr,M03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r3.jsonl
+3,inao.gouv.fr,C01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r1.jsonl
+3,inao.gouv.fr,C02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r1.jsonl
+3,inao.gouv.fr,C02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r2.jsonl
+3,inao.gouv.fr,C03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r2.jsonl
+3,inao.gouv.fr,C03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r3.jsonl
+3,inao.gouv.fr,C04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r1.jsonl
+3,inao.gouv.fr,C04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r2.jsonl
+3,inao.gouv.fr,C04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r3.jsonl
+3,inao.gouv.fr,C05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r1.jsonl
+3,inao.gouv.fr,C06-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r1.jsonl
+3,inao.gouv.fr,C06-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r3.jsonl
+3,inao.gouv.fr,C09-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r1.jsonl
+3,inao.gouv.fr,C09-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r2.jsonl
+3,inao.gouv.fr,C09-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r3.jsonl
+3,inao.gouv.fr,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+3,inao.gouv.fr,C10-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r3.jsonl
+3,inao.gouv.fr,C11-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r1.jsonl
+3,inao.gouv.fr,C11-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r3.jsonl
+3,inao.gouv.fr,C12-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r2.jsonl
+3,inao.gouv.fr,C13-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r1.jsonl
+3,inao.gouv.fr,C13-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r2.jsonl
+3,inao.gouv.fr,C13-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r3.jsonl
+3,inao.gouv.fr,K04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r1.jsonl
+3,inao.gouv.fr,K04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r3.jsonl
+4,Fromages AOP (CNAOL),K04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r1.jsonl
+4,Fromages AOP (CNAOL),K04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r3.jsonl
+4,Fromages AOP (CNAOL),K05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r3.jsonl
+5,reussir.fr,M03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r1.jsonl
+5,reussir.fr,C01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r1.jsonl
+5,reussir.fr,C02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r1.jsonl
+5,reussir.fr,C02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r2.jsonl
+5,reussir.fr,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+5,reussir.fr,C10-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r2.jsonl
+5,reussir.fr,C10-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r3.jsonl
+5,reussir.fr,C13-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r1.jsonl
+5,reussir.fr,C13-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r2.jsonl
+5,reussir.fr,C13-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r3.jsonl
+5,reussir.fr,K02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r1.jsonl
+5,reussir.fr,K02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r2.jsonl
+5,reussir.fr,K02-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r3.jsonl
+5,reussir.fr,K03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r2.jsonl
+5,reussir.fr,K04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r2.jsonl
+5,reussir.fr,K05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r3.jsonl
+6,Wikipédia,C01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r2.jsonl
+6,Wikipédia,C08-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r2.jsonl
+7,extranet.inao.gouv.fr,C08-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r1.jsonl
+7,extranet.inao.gouv.fr,C08-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r2.jsonl
+7,extranet.inao.gouv.fr,C08-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r3.jsonl
+7,extranet.inao.gouv.fr,C12-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r1.jsonl
+7,extranet.inao.gouv.fr,C12-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r2.jsonl
+7,extranet.inao.gouv.fr,K01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r2.jsonl
+7,extranet.inao.gouv.fr,K01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r3.jsonl
+7,extranet.inao.gouv.fr,K03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r1.jsonl
+7,extranet.inao.gouv.fr,K05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r1.jsonl
+7,extranet.inao.gouv.fr,K05-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r2.jsonl
+7,extranet.inao.gouv.fr,K05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r3.jsonl
+8,Poitou,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+8,Poitou,C10-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r2.jsonl
+9,alti-mag.com,C08-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r2.jsonl
+9,alti-mag.com,C08-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r3.jsonl
+9,alti-mag.com,C09-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r1.jsonl
+9,alti-mag.com,C09-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r2.jsonl
+9,alti-mag.com,C09-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r3.jsonl
+9,alti-mag.com,K01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r1.jsonl
+9,alti-mag.com,K01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r2.jsonl
+9,alti-mag.com,K01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r3.jsonl
+9,alti-mag.com,K03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r1.jsonl
+9,alti-mag.com,K03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r2.jsonl
+9,alti-mag.com,K03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r3.jsonl
+10,Bourgogne,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+10,Bourgogne,C10-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r2.jsonl
+11,ossau-iraty.fr,C03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r1.jsonl
+11,ossau-iraty.fr,C03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r3.jsonl
+11,ossau-iraty.fr,C05-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r2.jsonl
+11,ossau-iraty.fr,C05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r3.jsonl
+11,ossau-iraty.fr,C12-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r3.jsonl
+11,ossau-iraty.fr,C14-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r1.jsonl
+11,ossau-iraty.fr,C14-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r2.jsonl
+11,ossau-iraty.fr,C14-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r3.jsonl
+12,Auvergne-Rhône-Alpes,C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+12,Auvergne-Rhône-Alpes,C10-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r2.jsonl
+13,routard.com,C03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r1.jsonl
+13,routard.com,C03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r2.jsonl
+13,routard.com,C03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r3.jsonl
+13,routard.com,C06-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r1.jsonl
+13,routard.com,C06-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r3.jsonl
+13,routard.com,C13-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r2.jsonl
+13,routard.com,C14-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r1.jsonl
+13,routard.com,C14-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r3.jsonl
+14,M01 (claude),M01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r1.jsonl
+14,M01 (claude),M01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r2.jsonl
+14,M01 (claude),M01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r3.jsonl
+15,M02 (claude),M02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r1.jsonl
+15,M02 (claude),M02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r2.jsonl
+15,M02 (claude),M02-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r3.jsonl
+16,M03 (claude),M03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r1.jsonl
+16,M03 (claude),M03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r2.jsonl
+16,M03 (claude),M03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M03-claude-r3.jsonl
+17,C01 (claude),C01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r1.jsonl
+17,C01 (claude),C01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r2.jsonl
+17,C01 (claude),C01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C01-claude-r3.jsonl
+18,C02 (claude),C02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r1.jsonl
+18,C02 (claude),C02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r2.jsonl
+18,C02 (claude),C02-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C02-claude-r3.jsonl
+19,C03 (claude),C03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r1.jsonl
+19,C03 (claude),C03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r2.jsonl
+19,C03 (claude),C03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C03-claude-r3.jsonl
+20,C04 (claude),C04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r1.jsonl
+20,C04 (claude),C04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r2.jsonl
+20,C04 (claude),C04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C04-claude-r3.jsonl
+21,C05 (claude),C05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r1.jsonl
+21,C05 (claude),C05-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r2.jsonl
+21,C05 (claude),C05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C05-claude-r3.jsonl
+22,C06 (claude),C06-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r1.jsonl
+22,C06 (claude),C06-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r2.jsonl
+22,C06 (claude),C06-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C06-claude-r3.jsonl
+23,C07 (claude),C07-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C07-claude-r1.jsonl
+23,C07 (claude),C07-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C07-claude-r2.jsonl
+23,C07 (claude),C07-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C07-claude-r3.jsonl
+24,C08 (claude),C08-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r1.jsonl
+24,C08 (claude),C08-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r2.jsonl
+24,C08 (claude),C08-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C08-claude-r3.jsonl
+25,C09 (claude),C09-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r1.jsonl
+25,C09 (claude),C09-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r2.jsonl
+25,C09 (claude),C09-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C09-claude-r3.jsonl
+26,C10 (claude),C10-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r1.jsonl
+26,C10 (claude),C10-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r2.jsonl
+26,C10 (claude),C10-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C10-claude-r3.jsonl
+27,C11 (claude),C11-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r1.jsonl
+27,C11 (claude),C11-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r2.jsonl
+27,C11 (claude),C11-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C11-claude-r3.jsonl
+28,C12 (claude),C12-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r1.jsonl
+28,C12 (claude),C12-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r2.jsonl
+28,C12 (claude),C12-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C12-claude-r3.jsonl
+29,C13 (claude),C13-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r1.jsonl
+29,C13 (claude),C13-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r2.jsonl
+29,C13 (claude),C13-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C13-claude-r3.jsonl
+30,C14 (claude),C14-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r1.jsonl
+30,C14 (claude),C14-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r2.jsonl
+30,C14 (claude),C14-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C14-claude-r3.jsonl
+31,C15 (claude),C15-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C15-claude-r1.jsonl
+31,C15 (claude),C15-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C15-claude-r2.jsonl
+31,C15 (claude),C15-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C15-claude-r3.jsonl
+32,C16 (claude),C16-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/C16-claude-r1.jsonl
+32,C16 (claude),C16-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/C16-claude-r2.jsonl
+32,C16 (claude),C16-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/C16-claude-r3.jsonl
+33,K01 (claude),K01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r1.jsonl
+33,K01 (claude),K01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r2.jsonl
+33,K01 (claude),K01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K01-claude-r3.jsonl
+34,K02 (claude),K02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r1.jsonl
+34,K02 (claude),K02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r2.jsonl
+34,K02 (claude),K02-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K02-claude-r3.jsonl
+35,K03 (claude),K03-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r1.jsonl
+35,K03 (claude),K03-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r2.jsonl
+35,K03 (claude),K03-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K03-claude-r3.jsonl
+36,K04 (claude),K04-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r1.jsonl
+36,K04 (claude),K04-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r2.jsonl
+36,K04 (claude),K04-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K04-claude-r3.jsonl
+37,K05 (claude),K05-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r1.jsonl
+37,K05 (claude),K05-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r2.jsonl
+37,K05 (claude),K05-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/K05-claude-r3.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M01-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r1.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M01-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r2.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M01-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M01-claude-r3.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M02-claude-r1,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r1.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M02-claude-r2,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r2.jsonl
+38,Pas encore de site public : rien que les IA puissent citer,M02-claude-r3,resultats/carte-aop-fromages/2026-10-28T174243/brut/M02-claude-r3.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web1.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web1.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web2.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web2.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web3.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web3.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web4.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/web4.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube1.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube1.jsonl
+39,"Peu de mentions hors de son site, moins que ses concurrents",signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube2.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube2.jsonl
+40,Aucune vidéo YouTube qui la nomme,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube1.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube1.jsonl
+40,Aucune vidéo YouTube qui la nomme,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube2.jsonl,signaux/carte-aop-fromages/2026-10-28T180240/brut/carte-des-aop-fromag-res-xipirons/youtube2.jsonl

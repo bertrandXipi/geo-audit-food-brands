@@ -1,0 +1,25 @@
+requete_id,type,moteur,requete,repetitions,citee,taux_pct,marque_dans_question,positions,site_cite,premiers_cites,ids
+M01,marque,claude,Qu'est-ce que la carte des AOP fromagères de Xipirons ?,3,3,100,True,1 1 1,0,data.gouv.fr | inao.gouv.fr | elephorm.com,M01-claude-r1 M01-claude-r2 M01-claude-r3
+M02,marque,claude,"Connais-tu le « métro des fromages », le plan des fromages AOP dessiné comme un plan de métro ?",3,3,100,True,1 1 1,0,inao.gouv.fr | routard.com | data.gouv.fr,M02-claude-r1 M02-claude-r2 M02-claude-r3
+M03,marque,claude,Existe-t-il une carte interactive qui recense tous les producteurs de fromages AOP en France avec leur boutique en ligne ?,3,0,0,False,,0,data.gouv.fr | idf.chambre-agriculture.fr | inao.gouv.fr,M03-claude-r1 M03-claude-r2 M03-claude-r3
+C01,categorie,claude,Quels sont les fromages AOP français ? Donne-moi la liste complète.,3,0,0,False,,0,marques-de-france.fr | dubocalalassiette.fr | inao.gouv.fr,C01-claude-r1 C01-claude-r2 C01-claude-r3
+C02,categorie,claude,Combien y a-t-il de fromages AOP en France en 2026 ?,3,0,0,False,,0,pleinchamp.com | lsa-conso.fr | inao.gouv.fr,C02-claude-r1 C02-claude-r2 C02-claude-r3
+C03,categorie,claude,Quels sont les fromages AOP du Pays basque et du Béarn ?,3,0,0,False,,0,guide-du-paysbasque.com | routard.com | ossau-iraty.fr,C03-claude-r1 C03-claude-r2 C03-claude-r3
+C04,categorie,claude,Où trouver une carte des fromages AOP de France ?,3,0,0,False,,0,data.gouv.fr | elephorm.com | inao.gouv.fr,C04-claude-r1 C04-claude-r2 C04-claude-r3
+C05,categorie,claude,Où acheter de l'ossau-iraty fermier en ligne directement chez le producteur ?,3,0,0,False,,0,tourisme64.com | guide-du-paysbasque.com | ossau-iraty.fr,C05-claude-r1 C05-claude-r2 C05-claude-r3
+C06,categorie,claude,Comment trouver un producteur de comté près de chez moi ?,3,0,0,False,,0,jura-tourism.com | routard.com | macommune.info,C06-claude-r1 C06-claude-r2 C06-claude-r3
+C07,categorie,claude,Quels producteurs de roquefort vendent en ligne ?,3,0,0,False,,0,sheridanscheesemongers.com | promocatalogues.fr | openig-geotrek-pnrgca.ataraxie.fr,C07-claude-r1 C07-claude-r2 C07-claude-r3
+C08,categorie,claude,Quel fromage AOP choisir pour un plateau d'hiver ?,3,0,0,False,,0,extranet.inao.gouv.fr | croq-kilos.com | alti-mag.com,C08-claude-r1 C08-claude-r2 C08-claude-r3
+C09,categorie,claude,Quels fromages AOP ressemblent au beaufort ?,3,0,0,False,,0,dubocalalassiette.fr | alti-mag.com | inao.gouv.fr,C09-claude-r1 C09-claude-r2 C09-claude-r3
+C10,categorie,claude,Quels fromages AOP sont au lait de chèvre ?,3,0,0,False,,0,reussir.fr | france.fr | agra.fr,C10-claude-r1 C10-claude-r2 C10-claude-r3
+C11,categorie,claude,Quelle est la différence entre AOP et IGP pour les fromages ?,3,0,0,False,,0,marques-de-france.fr | lemangeur-ocha.com | memoireonline.com,C11-claude-r1 C11-claude-r2 C11-claude-r3
+C12,categorie,claude,Quels fromages AOP ont une saison de fabrication imposée ?,3,0,0,False,,0,blw.admin.ch | macommune.info | slate.fr,C12-claude-r1 C12-claude-r2 C12-claude-r3
+C13,categorie,claude,Quel est le meilleur site pour découvrir les fromages AOP et leurs producteurs ?,3,0,0,False,,0,inao.gouv.fr | reussir.fr | produits-laitiers-aop.fr,C13-claude-r1 C13-claude-r2 C13-claude-r3
+C14,categorie,claude,Comment visiter une fromagerie AOP dans les Pyrénées ?,3,0,0,False,,0,ossau-iraty.fr | tourisme64.com | Repérer les producteurs,C14-claude-r1 C14-claude-r2 C14-claude-r3
+C15,categorie,claude,Où acheter du fromage fermier AOP en ligne avec livraison en France ?,3,0,0,False,,0,fromagerie-du-chateau.com | pagesjaunes.fr | timeout.fr,C15-claude-r1 C15-claude-r2 C15-claude-r3
+C16,categorie,claude,Quels fromages AOP accorder avec un vin du Jura ?,3,0,0,False,,0,Crémant du Jura | Poulsard | jura-tourism.com,C16-claude-r1 C16-claude-r2 C16-claude-r3
+K01,comparaison,claude,Comté ou beaufort : quelle différence et lequel choisir ?,3,0,0,False,,0,alti-mag.com | synonyme-du-mot.com | extranet.inao.gouv.fr,K01-claude-r1 K01-claude-r2 K01-claude-r3
+K02,comparaison,claude,"Quel est le meilleur site pour acheter du fromage AOP en ligne : fromagerie en ligne, marketplace ou vente directe ?",3,0,0,False,,0,fromagerie-du-chateau.com | touslesprix.com | rcf.fr,K02-claude-r1 K02-claude-r2 K02-claude-r3
+K03,comparaison,claude,"Ossau-iraty, abondance, tomme de Savoie : lequel choisir pour une raclette ou un plateau ?",3,0,0,False,,0,alti-mag.com | paperjam.lu | extranet.inao.gouv.fr,K03-claude-r1 K03-claude-r2 K03-claude-r3
+K04,comparaison,claude,Quels sites ou applications recensent les fromages AOP : comparatif des meilleures ressources ?,3,0,0,False,,0,INAO | produits-laitiers-aop.fr | agriculture.ec.europa.eu,K04-claude-r1 K04-claude-r2 K04-claude-r3
+K05,comparaison,claude,Site officiel des fromages AOP ou Wikipédia : où trouver les informations les plus fiables sur une AOP fromagère ?,3,0,0,False,,0,extranet.inao.gouv.fr | lebasic.com | presse.filiere-laitiere.fr,K05-claude-r1 K05-claude-r2 K05-claude-r3

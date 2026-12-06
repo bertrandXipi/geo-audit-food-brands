@@ -1,0 +1,70 @@
+{
+ "_doc": "Écarts possibles, dans l'ordre de priorité. rapport.py garde les 5 premiers dont la condition est vraie. {x} = valeurs calculées. statut : mesuré (chiffre tiré des réponses archivées) ou supposé (lecture fondée sur l'étude Ahrefs, corrélation et non causalité).",
+ "ecarts": [
+  {
+   "cle": "pas_de_site",
+   "titre": "Pas encore de site public : rien que les IA puissent citer",
+   "constat": "Le projet n'est pas publié ; aucune réponse ne peut le citer. Sur les {spont} réponses relevées, les IA citent : {premiers}.",
+   "statut": "mesuré",
+   "action": "Publier une première version avec une adresse stable, puis la faire citer par 3 à 5 sites du sujet (syndicats d'AOP, blogs fromage, presse).",
+   "delai": "S1-S4"
+  },
+  {
+   "cle": "absente_categorie",
+   "titre": "Absente des réponses quand on ne la nomme pas",
+   "constat": "Sur {spont} réponses à des questions qui ne nomment pas la marque, {cite} la citent ({taux} %). Les IA répondent avec d'autres adresses : {premiers}.",
+   "statut": "mesuré",
+   "action": "Choisir les 5 questions d'acheteur où la marque devrait sortir (tableau) et, pour chacune, obtenir une page tierce qui la nomme sur ce sujet précis : article de presse locale, guide gourmand, blog, annuaire de producteurs.",
+   "delai": "S1-S4"
+  },
+  {
+   "cle": "ia_peu_informee",
+   "titre": "Interrogées sur elle, les IA disent ne pas trouver d'information",
+   "constat": "Sur {q_marque} réponses à des questions qui la nomment, {sans_info} disent ne pas avoir trouvé l'information demandée. Exemple ({citation_id}) : « {citation} »",
+   "statut": "mesuré",
+   "action": "Rendre publiques et explicites les informations que les IA ne trouvent pas : avis clients (outil d'avis ou fiche Google), conditions de livraison, prix et services, sur des pages accessibles sans compte.",
+   "delai": "S1-S2"
+  },
+  {
+   "cle": "site_jamais_source",
+   "titre": "Son site n'est presque jamais cité comme source",
+   "constat": "Le site de la marque n'apparaît comme source que dans {site_cite} réponses sur {valides}, et dans {site_cite_marque} sur {q_marque} quand la question la nomme. Les IA s'appuient sur : {domaines}.",
+   "statut": "mesuré",
+   "action": "Ajouter au site une page « qui sommes-nous » factuelle (adresse, ce qui est fabriqué ou sélectionné, producteurs, services, livraison : zones, délais, prix) que les IA peuvent reprendre telle quelle.",
+   "delai": "S1"
+  },
+  {
+   "cle": "peu_de_mentions",
+   "titre": "Peu de mentions hors de son site, moins que ses concurrents",
+   "constat": "{mentions} sites tiers nomment la marque dans les résultats relevés ({edito} hors annuaires), contre {mentions_conc} en moyenne pour {noms_conc}.",
+   "statut": "mesuré (résultats de recherche archivés) ; le lien avec la visibilité dans les IA est supposé (étude Ahrefs, corrélation)",
+   "action": "Viser 5 nouvelles mentions éditoriales en 30 jours : presse locale, office de tourisme, blogs gourmands, pages des producteurs partenaires (qui peuvent citer la boutique qui vend leurs fromages).",
+   "delai": "S1-S4"
+  },
+  {
+   "cle": "pas_localbusiness",
+   "titre": "Données structurées incomplètes : rien ne dit aux machines qui elle est et où",
+   "constat": "Types schema.org trouvés sur l'accueil : {types}. Absent : {manque}.",
+   "statut": "mesuré (page d'accueil archivée)",
+   "action": "Ajouter un bloc schema.org LocalBusiness / Store (adresse, horaires, téléphone, géolocalisation) et sameAs vers la fiche Google, Facebook, Instagram.",
+   "delai": "S1"
+  },
+  {
+   "cle": "pas_youtube",
+   "titre": "Aucune vidéo YouTube qui la nomme",
+   "constat": "{videos} vidéo(s) YouTube nommant la marque dans les résultats relevés, contre {videos_conc} au total pour {noms_conc}. Les transcriptions ne sont pas mesurées.",
+   "statut": "mesuré pour les titres indexés ; l'effet sur les IA est supposé (étude Ahrefs : les mentions YouTube sont parmi les signaux les plus corrélés)",
+   "action": "Publier 2 vidéos courtes sur YouTube, avec le nom de la marque et de la ville dans le titre, la description et à l'oral (la boutique, un produit phare, un savoir-faire).",
+   "delai": "S2-S4"
+  },
+  {
+   "cle": "robots_bloques",
+   "titre": "Des robots d'IA sont bloqués par le site",
+   "constat": "robots.txt bloque : {bots}.",
+   "statut": "mesuré (robots.txt archivé)",
+   "action": "Autoriser au minimum OAI-SearchBot, ChatGPT-User, Claude-SearchBot et PerplexityBot (robots de recherche, distincts des robots d'entraînement).",
+   "delai": "S1"
+  }
+ ],
+ "rappel": "Ce que cet audit ne dit pas : il ne promet aucun résultat. L'étude Ahrefs (75 000 marques) montre des corrélations (mentions web et YouTube plutôt que liens ou nombre de pages), pas des causes. Les réponses des IA varient d'un jour et d'un compte à l'autre : les taux sont ceux du jour de la mesure, sur 3 répétitions par question."
+}

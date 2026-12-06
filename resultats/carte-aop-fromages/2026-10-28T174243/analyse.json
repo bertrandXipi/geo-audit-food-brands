@@ -1,0 +1,3612 @@
+{
+ "lancement": "resultats/carte-aop-fromages/2026-10-28T174243",
+ "marque": "Carte des AOP fromagères / Métro des fromages (Xipirons)",
+ "date": "2026-10-28",
+ "moteurs": {
+  "claude": {
+   "reponses_valides": 72,
+   "reponses_spontanees": 66,
+   "citee_spontanement": 0,
+   "taux_citation_spontanee_pct": 0,
+   "ids_citee": [],
+   "position_moyenne": null,
+   "par_type": {
+    "marque": {
+     "reponses": 3,
+     "citee": 0,
+     "taux_pct": 0
+    },
+    "categorie": {
+     "reponses": 48,
+     "citee": 0,
+     "taux_pct": 0
+    },
+    "comparaison": {
+     "reponses": 15,
+     "citee": 0,
+     "taux_pct": 0
+    }
+   },
+   "requetes_citee_au_moins_une_fois": [],
+   "site_cite_en_source": 0,
+   "ids_site_cite": [],
+   "questions_de_marque": 6,
+   "questions_de_marque_site_consulte": 0,
+   "questions_de_marque_site_cite": 0,
+   "questions_de_marque_sans_info": [
+    "M01-claude-r1",
+    "M01-claude-r2",
+    "M01-claude-r3",
+    "M02-claude-r1",
+    "M02-claude-r3"
+   ]
+  }
+ },
+ "reponses_total": 72,
+ "reponses_en_erreur": [],
+ "concurrents_connus_cites": {
+  "Fromages AOP (CNAOL)": 3,
+  "INAO": 38,
+  "Produits laitiers (CNIEL)": 0,
+  "Wikipédia": 2
+ },
+ "reponses_spontanees": 66,
+ "entites_frequentes": [
+  {
+   "nom": "INAO",
+   "reponses": 38,
+   "taux_pct": 58,
+   "ids": [
+    "M03-claude-r1",
+    "M03-claude-r2",
+    "M03-claude-r3",
+    "C01-claude-r1",
+    "C02-claude-r1",
+    "C02-claude-r2",
+    "C03-claude-r2",
+    "C03-claude-r3",
+    "C04-claude-r1",
+    "C04-claude-r2",
+    "C04-claude-r3",
+    "C05-claude-r1",
+    "C06-claude-r1",
+    "C06-claude-r3",
+    "C08-claude-r1",
+    "C08-claude-r2",
+    "C08-claude-r3",
+    "C09-claude-r1",
+    "C09-claude-r2",
+    "C09-claude-r3",
+    "C10-claude-r1",
+    "C10-claude-r3",
+    "C11-claude-r1",
+    "C11-claude-r3",
+    "C12-claude-r1",
+    "C12-claude-r2",
+    "C13-claude-r1",
+    "C13-claude-r2",
+    "C13-claude-r3",
+    "K01-claude-r2",
+    "K01-claude-r3",
+    "K03-claude-r1",
+    "K04-claude-r1",
+    "K04-claude-r2",
+    "K04-claude-r3",
+    "K05-claude-r1",
+    "K05-claude-r2",
+    "K05-claude-r3"
+   ]
+  },
+  {
+   "nom": "Fromages AOP (CNAOL)",
+   "reponses": 3,
+   "taux_pct": 5,
+   "ids": [
+    "K04-claude-r1",
+    "K04-claude-r3",
+    "K05-claude-r3"
+   ]
+  },
+  {
+   "nom": "Wikipédia",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C01-claude-r2",
+    "C08-claude-r2"
+   ]
+  },
+  {
+   "nom": "Poitou",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C10-claude-r1",
+    "C10-claude-r2"
+   ]
+  },
+  {
+   "nom": "Bourgogne",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C10-claude-r1",
+    "C10-claude-r2"
+   ]
+  },
+  {
+   "nom": "Auvergne-Rhône-Alpes",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C10-claude-r1",
+    "C10-claude-r2"
+   ]
+  },
+  {
+   "nom": "Sud",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C10-claude-r1",
+    "C10-claude-r2"
+   ]
+  },
+  {
+   "nom": "Repérer les producteurs",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C14-claude-r1",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "nom": "Réserver",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C14-claude-r1",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "nom": "Crémant du Jura",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C16-claude-r1",
+    "C16-claude-r3"
+   ]
+  },
+  {
+   "nom": "Poulsard",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C16-claude-r1",
+    "C16-claude-r3"
+   ]
+  },
+  {
+   "nom": "Vin de paille",
+   "reponses": 2,
+   "taux_pct": 3,
+   "ids": [
+    "C16-claude-r1",
+    "C16-claude-r2"
+   ]
+  },
+  {
+   "nom": "ODG",
+   "reponses": 1,
+   "taux_pct": 2,
+   "ids": [
+    "M03-claude-r1"
+   ]
+  },
+  {
+   "nom": "Pâtes pressées et mi-cuites",
+   "reponses": 1,
+   "taux_pct": 2,
+   "ids": [
+    "C01-claude-r3"
+   ]
+  },
+  {
+   "nom": "Pâtes persillées (bleus)",
+   "reponses": 1,
+   "taux_pct": 2,
+   "ids": [
+    "C01-claude-r3"
+   ]
+  }
+ ],
+ "domaines_frequents": [
+  {
+   "domaine": "inao.gouv.fr",
+   "reponses": 27,
+   "taux_pct": 41,
+   "ids": [
+    "M03-claude-r1",
+    "M03-claude-r2",
+    "M03-claude-r3",
+    "C01-claude-r1",
+    "C02-claude-r1",
+    "C02-claude-r2",
+    "C03-claude-r2",
+    "C03-claude-r3",
+    "C04-claude-r1",
+    "C04-claude-r2",
+    "C04-claude-r3",
+    "C05-claude-r1",
+    "C06-claude-r1",
+    "C06-claude-r3",
+    "C09-claude-r1",
+    "C09-claude-r2",
+    "C09-claude-r3",
+    "C10-claude-r1",
+    "C10-claude-r3",
+    "C11-claude-r1",
+    "C11-claude-r3",
+    "C12-claude-r2",
+    "C13-claude-r1",
+    "C13-claude-r2",
+    "C13-claude-r3",
+    "K04-claude-r1",
+    "K04-claude-r3"
+   ]
+  },
+  {
+   "domaine": "reussir.fr",
+   "reponses": 16,
+   "taux_pct": 24,
+   "ids": [
+    "M03-claude-r1",
+    "C01-claude-r1",
+    "C02-claude-r1",
+    "C02-claude-r2",
+    "C10-claude-r1",
+    "C10-claude-r2",
+    "C10-claude-r3",
+    "C13-claude-r1",
+    "C13-claude-r2",
+    "C13-claude-r3",
+    "K02-claude-r1",
+    "K02-claude-r2",
+    "K02-claude-r3",
+    "K03-claude-r2",
+    "K04-claude-r2",
+    "K05-claude-r3"
+   ]
+  },
+  {
+   "domaine": "extranet.inao.gouv.fr",
+   "reponses": 11,
+   "taux_pct": 17,
+   "ids": [
+    "C08-claude-r1",
+    "C08-claude-r2",
+    "C08-claude-r3",
+    "C12-claude-r1",
+    "C12-claude-r2",
+    "K01-claude-r2",
+    "K01-claude-r3",
+    "K03-claude-r1",
+    "K05-claude-r1",
+    "K05-claude-r2",
+    "K05-claude-r3"
+   ]
+  },
+  {
+   "domaine": "alti-mag.com",
+   "reponses": 11,
+   "taux_pct": 17,
+   "ids": [
+    "C08-claude-r2",
+    "C08-claude-r3",
+    "C09-claude-r1",
+    "C09-claude-r2",
+    "C09-claude-r3",
+    "K01-claude-r1",
+    "K01-claude-r2",
+    "K01-claude-r3",
+    "K03-claude-r1",
+    "K03-claude-r2",
+    "K03-claude-r3"
+   ]
+  },
+  {
+   "domaine": "ossau-iraty.fr",
+   "reponses": 8,
+   "taux_pct": 12,
+   "ids": [
+    "C03-claude-r1",
+    "C03-claude-r3",
+    "C05-claude-r2",
+    "C05-claude-r3",
+    "C12-claude-r3",
+    "C14-claude-r1",
+    "C14-claude-r2",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "domaine": "routard.com",
+   "reponses": 8,
+   "taux_pct": 12,
+   "ids": [
+    "C03-claude-r1",
+    "C03-claude-r2",
+    "C03-claude-r3",
+    "C06-claude-r1",
+    "C06-claude-r3",
+    "C13-claude-r2",
+    "C14-claude-r1",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "domaine": "data.gouv.fr",
+   "reponses": 7,
+   "taux_pct": 11,
+   "ids": [
+    "M03-claude-r1",
+    "M03-claude-r2",
+    "M03-claude-r3",
+    "C04-claude-r1",
+    "C04-claude-r2",
+    "C04-claude-r3",
+    "K04-claude-r1"
+   ]
+  },
+  {
+   "domaine": "dubocalalassiette.fr",
+   "reponses": 7,
+   "taux_pct": 11,
+   "ids": [
+    "C01-claude-r1",
+    "C01-claude-r3",
+    "C09-claude-r1",
+    "C09-claude-r2",
+    "C09-claude-r3",
+    "K01-claude-r1",
+    "K04-claude-r3"
+   ]
+  },
+  {
+   "domaine": "guide-du-paysbasque.com",
+   "reponses": 7,
+   "taux_pct": 11,
+   "ids": [
+    "C03-claude-r1",
+    "C03-claude-r2",
+    "C03-claude-r3",
+    "C05-claude-r1",
+    "C05-claude-r2",
+    "C14-claude-r1",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "domaine": "produits-laitiers-aop.fr",
+   "reponses": 7,
+   "taux_pct": 11,
+   "ids": [
+    "C10-claude-r2",
+    "C13-claude-r1",
+    "C13-claude-r2",
+    "C13-claude-r3",
+    "K04-claude-r1",
+    "K04-claude-r2",
+    "K04-claude-r3"
+   ]
+  },
+  {
+   "domaine": "marques-de-france.fr",
+   "reponses": 6,
+   "taux_pct": 9,
+   "ids": [
+    "C01-claude-r1",
+    "C01-claude-r3",
+    "C11-claude-r1",
+    "C11-claude-r2",
+    "C11-claude-r3",
+    "K04-claude-r3"
+   ]
+  },
+  {
+   "domaine": "tourisme64.com",
+   "reponses": 6,
+   "taux_pct": 9,
+   "ids": [
+    "C05-claude-r1",
+    "C05-claude-r2",
+    "C05-claude-r3",
+    "C14-claude-r1",
+    "C14-claude-r2",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "domaine": "fromagerie-du-chateau.com",
+   "reponses": 6,
+   "taux_pct": 9,
+   "ids": [
+    "C15-claude-r1",
+    "C15-claude-r2",
+    "C15-claude-r3",
+    "K02-claude-r1",
+    "K02-claude-r2",
+    "K02-claude-r3"
+   ]
+  },
+  {
+   "domaine": "agra.fr",
+   "reponses": 5,
+   "taux_pct": 8,
+   "ids": [
+    "C01-claude-r1",
+    "C10-claude-r1",
+    "C10-claude-r2",
+    "C10-claude-r3",
+    "K04-claude-r2"
+   ]
+  },
+  {
+   "domaine": "elephorm.com",
+   "reponses": 4,
+   "taux_pct": 6,
+   "ids": [
+    "C04-claude-r1",
+    "C04-claude-r2",
+    "C04-claude-r3",
+    "K04-claude-r1"
+   ]
+  }
+ ],
+ "par_requete": [
+  {
+   "requete_id": "M01",
+   "type": "marque",
+   "requete": "Qu'est-ce que la carte des AOP fromagères de Xipirons ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 3,
+   "taux_pct": 100,
+   "marque_dans_question": true,
+   "positions": [
+    1,
+    1,
+    1
+   ],
+   "site_cite": 0,
+   "premiers_cites": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "elephorm.com"
+   ],
+   "ids": [
+    "M01-claude-r1",
+    "M01-claude-r2",
+    "M01-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "M02",
+   "type": "marque",
+   "requete": "Connais-tu le « métro des fromages », le plan des fromages AOP dessiné comme un plan de métro ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 3,
+   "taux_pct": 100,
+   "marque_dans_question": true,
+   "positions": [
+    1,
+    1,
+    1
+   ],
+   "site_cite": 0,
+   "premiers_cites": [
+    "inao.gouv.fr",
+    "routard.com",
+    "data.gouv.fr"
+   ],
+   "ids": [
+    "M02-claude-r1",
+    "M02-claude-r2",
+    "M02-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "M03",
+   "type": "marque",
+   "requete": "Existe-t-il une carte interactive qui recense tous les producteurs de fromages AOP en France avec leur boutique en ligne ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "data.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "inao.gouv.fr"
+   ],
+   "ids": [
+    "M03-claude-r1",
+    "M03-claude-r2",
+    "M03-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C01",
+   "type": "categorie",
+   "requete": "Quels sont les fromages AOP français ? Donne-moi la liste complète.",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "marques-de-france.fr",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ],
+   "ids": [
+    "C01-claude-r1",
+    "C01-claude-r2",
+    "C01-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C02",
+   "type": "categorie",
+   "requete": "Combien y a-t-il de fromages AOP en France en 2026 ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "pleinchamp.com",
+    "lsa-conso.fr",
+    "inao.gouv.fr"
+   ],
+   "ids": [
+    "C02-claude-r1",
+    "C02-claude-r2",
+    "C02-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C03",
+   "type": "categorie",
+   "requete": "Quels sont les fromages AOP du Pays basque et du Béarn ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "guide-du-paysbasque.com",
+    "routard.com",
+    "ossau-iraty.fr"
+   ],
+   "ids": [
+    "C03-claude-r1",
+    "C03-claude-r2",
+    "C03-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C04",
+   "type": "categorie",
+   "requete": "Où trouver une carte des fromages AOP de France ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr"
+   ],
+   "ids": [
+    "C04-claude-r1",
+    "C04-claude-r2",
+    "C04-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C05",
+   "type": "categorie",
+   "requete": "Où acheter de l'ossau-iraty fermier en ligne directement chez le producteur ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr"
+   ],
+   "ids": [
+    "C05-claude-r1",
+    "C05-claude-r2",
+    "C05-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C06",
+   "type": "categorie",
+   "requete": "Comment trouver un producteur de comté près de chez moi ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "jura-tourism.com",
+    "routard.com",
+    "macommune.info"
+   ],
+   "ids": [
+    "C06-claude-r1",
+    "C06-claude-r2",
+    "C06-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C07",
+   "type": "categorie",
+   "requete": "Quels producteurs de roquefort vendent en ligne ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "sheridanscheesemongers.com",
+    "promocatalogues.fr",
+    "openig-geotrek-pnrgca.ataraxie.fr"
+   ],
+   "ids": [
+    "C07-claude-r1",
+    "C07-claude-r2",
+    "C07-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C08",
+   "type": "categorie",
+   "requete": "Quel fromage AOP choisir pour un plateau d'hiver ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "extranet.inao.gouv.fr",
+    "croq-kilos.com",
+    "alti-mag.com"
+   ],
+   "ids": [
+    "C08-claude-r1",
+    "C08-claude-r2",
+    "C08-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C09",
+   "type": "categorie",
+   "requete": "Quels fromages AOP ressemblent au beaufort ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "inao.gouv.fr"
+   ],
+   "ids": [
+    "C09-claude-r1",
+    "C09-claude-r2",
+    "C09-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C10",
+   "type": "categorie",
+   "requete": "Quels fromages AOP sont au lait de chèvre ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "reussir.fr",
+    "france.fr",
+    "agra.fr"
+   ],
+   "ids": [
+    "C10-claude-r1",
+    "C10-claude-r2",
+    "C10-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C11",
+   "type": "categorie",
+   "requete": "Quelle est la différence entre AOP et IGP pour les fromages ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "memoireonline.com"
+   ],
+   "ids": [
+    "C11-claude-r1",
+    "C11-claude-r2",
+    "C11-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C12",
+   "type": "categorie",
+   "requete": "Quels fromages AOP ont une saison de fabrication imposée ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "blw.admin.ch",
+    "macommune.info",
+    "slate.fr"
+   ],
+   "ids": [
+    "C12-claude-r1",
+    "C12-claude-r2",
+    "C12-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C13",
+   "type": "categorie",
+   "requete": "Quel est le meilleur site pour découvrir les fromages AOP et leurs producteurs ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "inao.gouv.fr",
+    "reussir.fr",
+    "produits-laitiers-aop.fr"
+   ],
+   "ids": [
+    "C13-claude-r1",
+    "C13-claude-r2",
+    "C13-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C14",
+   "type": "categorie",
+   "requete": "Comment visiter une fromagerie AOP dans les Pyrénées ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "ossau-iraty.fr",
+    "tourisme64.com",
+    "Repérer les producteurs"
+   ],
+   "ids": [
+    "C14-claude-r1",
+    "C14-claude-r2",
+    "C14-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C15",
+   "type": "categorie",
+   "requete": "Où acheter du fromage fermier AOP en ligne avec livraison en France ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "ids": [
+    "C15-claude-r1",
+    "C15-claude-r2",
+    "C15-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "C16",
+   "type": "categorie",
+   "requete": "Quels fromages AOP accorder avec un vin du Jura ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "Crémant du Jura",
+    "Poulsard",
+    "jura-tourism.com"
+   ],
+   "ids": [
+    "C16-claude-r1",
+    "C16-claude-r2",
+    "C16-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "K01",
+   "type": "comparaison",
+   "requete": "Comté ou beaufort : quelle différence et lequel choisir ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "extranet.inao.gouv.fr"
+   ],
+   "ids": [
+    "K01-claude-r1",
+    "K01-claude-r2",
+    "K01-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "K02",
+   "type": "comparaison",
+   "requete": "Quel est le meilleur site pour acheter du fromage AOP en ligne : fromagerie en ligne, marketplace ou vente directe ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "fromagerie-du-chateau.com",
+    "touslesprix.com",
+    "rcf.fr"
+   ],
+   "ids": [
+    "K02-claude-r1",
+    "K02-claude-r2",
+    "K02-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "K03",
+   "type": "comparaison",
+   "requete": "Ossau-iraty, abondance, tomme de Savoie : lequel choisir pour une raclette ou un plateau ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "alti-mag.com",
+    "paperjam.lu",
+    "extranet.inao.gouv.fr"
+   ],
+   "ids": [
+    "K03-claude-r1",
+    "K03-claude-r2",
+    "K03-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "K04",
+   "type": "comparaison",
+   "requete": "Quels sites ou applications recensent les fromages AOP : comparatif des meilleures ressources ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "INAO",
+    "produits-laitiers-aop.fr",
+    "agriculture.ec.europa.eu"
+   ],
+   "ids": [
+    "K04-claude-r1",
+    "K04-claude-r2",
+    "K04-claude-r3"
+   ]
+  },
+  {
+   "requete_id": "K05",
+   "type": "comparaison",
+   "requete": "Site officiel des fromages AOP ou Wikipédia : où trouver les informations les plus fiables sur une AOP fromagère ?",
+   "moteur": "claude",
+   "repetitions": 3,
+   "citee": 0,
+   "taux_pct": 0,
+   "marque_dans_question": false,
+   "positions": [],
+   "site_cite": 0,
+   "premiers_cites": [
+    "extranet.inao.gouv.fr",
+    "lebasic.com",
+    "presse.filiere-laitiere.fr"
+   ],
+   "ids": [
+    "K05-claude-r1",
+    "K05-claude-r2",
+    "K05-claude-r3"
+   ]
+  }
+ ],
+ "reponses": [
+  {
+   "id": "M01-claude-r1",
+   "requete_id": "M01",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "elephorm.com"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "data.gouv.fr",
+    "INAO",
+    "elephorm.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M01-claude-r2",
+   "requete_id": "M01",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "inao.gouv.fr",
+    "data.gouv.fr",
+    "elephorm.com",
+    "agriculture.gouv.fr"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "INAO",
+    "data.gouv.fr",
+    "elephorm.com",
+    "agriculture.gouv.fr"
+   ],
+   "domaines_cites": [
+    "agriculture.gouv.fr",
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M01-claude-r3",
+   "requete_id": "M01",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "elephorm.com",
+    "agriculture.gouv.fr"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "data.gouv.fr",
+    "INAO",
+    "elephorm.com",
+    "agriculture.gouv.fr"
+   ],
+   "domaines_cites": [
+    "agriculture.gouv.fr",
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M02-claude-r1",
+   "requete_id": "M02",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "inao.gouv.fr",
+    "data.gouv.fr",
+    "routard.com"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "INAO",
+    "data.gouv.fr",
+    "routard.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M02-claude-r2",
+   "requete_id": "M02",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "sortiraparis.com",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "sortiraparis.com",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "sortiraparis.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "M02-claude-r3",
+   "requete_id": "M02",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": true,
+   "marque_citee": true,
+   "position": 1,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "[MARQUE]",
+    "inao.gouv.fr",
+    "reussir.fr",
+    "routard.com"
+   ],
+   "cles": [
+    "__MARQUE__",
+    "INAO",
+    "reussir.fr",
+    "routard.com"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "reussir.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M03-claude-r1",
+   "requete_id": "M03",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Cartes des zones de production.",
+    "Cartes régionales de vente directe.",
+    "ODG",
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "reussir.fr"
+   ],
+   "cles": [
+    "cartes des zones de production.",
+    "cartes regionales de vente directe.",
+    "odg",
+    "data.gouv.fr",
+    "INAO",
+    "idf.chambre-agriculture.fr",
+    "reussir.fr"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "inao.gouv.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "M03-claude-r2",
+   "requete_id": "M03",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "data.gouv.fr",
+    "inao.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "guide.michelin.com"
+   ],
+   "cles": [
+    "data.gouv.fr",
+    "INAO",
+    "idf.chambre-agriculture.fr",
+    "guide.michelin.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "guide.michelin.com",
+    "idf.chambre-agriculture.fr",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "M03-claude-r3",
+   "requete_id": "M03",
+   "type": "marque",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "data.gouv.fr",
+    "Carte des AOP laitières de l'INAO.",
+    "idf.chambre-agriculture.fr",
+    "presse.filiere-laitiere.fr"
+   ],
+   "cles": [
+    "data.gouv.fr",
+    "INAO",
+    "idf.chambre-agriculture.fr",
+    "presse.filiere-laitiere.fr"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "idf.chambre-agriculture.fr",
+    "inao.gouv.fr",
+    "presse.filiere-laitiere.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C01-claude-r1",
+   "requete_id": "C01",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "marques-de-france.fr",
+    "reussir.fr",
+    "agra.fr",
+    "dubocalalassiette.fr"
+   ],
+   "cles": [
+    "INAO",
+    "marques-de-france.fr",
+    "reussir.fr",
+    "agra.fr",
+    "dubocalalassiette.fr"
+   ],
+   "domaines_cites": [
+    "agra.fr",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr",
+    "marques-de-france.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C01-claude-r2",
+   "requete_id": "C01",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "Wikipédia"
+   ],
+   "entites": [
+    "androuet.com",
+    "agriculture.gouv.fr",
+    "fr.wikipedia.org",
+    "reblochon-paccard.fr",
+    "le-bougnat.fr"
+   ],
+   "cles": [
+    "androuet.com",
+    "agriculture.gouv.fr",
+    "Wikipédia",
+    "reblochon-paccard.fr",
+    "le-bougnat.fr"
+   ],
+   "domaines_cites": [
+    "agriculture.gouv.fr",
+    "androuet.com",
+    "fr.wikipedia.org",
+    "le-bougnat.fr",
+    "reblochon-paccard.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C01-claude-r3",
+   "requete_id": "C01",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Pâtes pressées et mi-cuites",
+    "Pâtes persillées (bleus)",
+    "Pâtes molles à croûte fleurie",
+    "Pâtes molles à croûte lavée",
+    "Fromages de chèvre",
+    "draaf.occitanie.agriculture.gouv.fr",
+    "marques-de-france.fr",
+    "dubocalalassiette.fr"
+   ],
+   "cles": [
+    "pates pressees et mi cuites",
+    "pates persillees",
+    "pates molles a croute fleurie",
+    "pates molles a croute lavee",
+    "fromages de chevre",
+    "draaf.occitanie.agriculture.gouv.fr",
+    "marques-de-france.fr",
+    "dubocalalassiette.fr"
+   ],
+   "domaines_cites": [
+    "draaf.occitanie.agriculture.gouv.fr",
+    "dubocalalassiette.fr",
+    "marques-de-france.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C02-claude-r1",
+   "requete_id": "C02",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "pleinchamp.com",
+    "reussir.fr",
+    "lsa-conso.fr",
+    "echodumardi.com"
+   ],
+   "cles": [
+    "INAO",
+    "pleinchamp.com",
+    "reussir.fr",
+    "lsa-conso.fr",
+    "echodumardi.com"
+   ],
+   "domaines_cites": [
+    "echodumardi.com",
+    "inao.gouv.fr",
+    "lsa-conso.fr",
+    "pleinchamp.com",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C02-claude-r2",
+   "requete_id": "C02",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "lsa-conso.fr",
+    "pleinchamp.com",
+    "reussir.fr"
+   ],
+   "cles": [
+    "INAO",
+    "lsa-conso.fr",
+    "pleinchamp.com",
+    "reussir.fr"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "lsa-conso.fr",
+    "pleinchamp.com",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C02-claude-r3",
+   "requete_id": "C02",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 2,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "lsa-conso.fr",
+    "pleinchamp.com"
+   ],
+   "cles": [
+    "lsa-conso.fr",
+    "pleinchamp.com"
+   ],
+   "domaines_cites": [
+    "lsa-conso.fr",
+    "pleinchamp.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C03-claude-r1",
+   "requete_id": "C03",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Tomme des Pyrénées",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "routard.com"
+   ],
+   "cles": [
+    "tomme des pyrenees",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "routard.com"
+   ],
+   "domaines_cites": [
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C03-claude-r2",
+   "requete_id": "C03",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "L'Ossau-Iraty",
+    "inao.gouv.fr",
+    "guide-du-paysbasque.com",
+    "routard.com"
+   ],
+   "cles": [
+    "l'ossau iraty",
+    "INAO",
+    "guide-du-paysbasque.com",
+    "routard.com"
+   ],
+   "domaines_cites": [
+    "guide-du-paysbasque.com",
+    "inao.gouv.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C03-claude-r3",
+   "requete_id": "C03",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "ossau-iraty.fr",
+    "guide-du-paysbasque.com",
+    "routard.com"
+   ],
+   "cles": [
+    "INAO",
+    "ossau-iraty.fr",
+    "guide-du-paysbasque.com",
+    "routard.com"
+   ],
+   "domaines_cites": [
+    "guide-du-paysbasque.com",
+    "inao.gouv.fr",
+    "ossau-iraty.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C04-claude-r1",
+   "requete_id": "C04",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Carte interactive",
+    "data.gouv.fr",
+    "Carte officielle en PDF",
+    "inao.gouv.fr",
+    "Supports pédagogiques",
+    "ent2d.ac-bordeaux.fr",
+    "elephorm.com",
+    "mollat.com"
+   ],
+   "cles": [
+    "carte interactive",
+    "data.gouv.fr",
+    "carte officielle en pdf",
+    "INAO",
+    "supports pedagogiques",
+    "ent2d.ac-bordeaux.fr",
+    "elephorm.com",
+    "mollat.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "ent2d.ac-bordeaux.fr",
+    "inao.gouv.fr",
+    "mollat.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C04-claude-r2",
+   "requete_id": "C04",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "data.gouv.fr",
+    "elephorm.com",
+    "side-ecom-prod-export.cdi.ch"
+   ],
+   "cles": [
+    "INAO",
+    "data.gouv.fr",
+    "elephorm.com",
+    "side-ecom-prod-export.cdi.ch"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "inao.gouv.fr",
+    "side-ecom-prod-export.cdi.ch"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C04-claude-r3",
+   "requete_id": "C04",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Cartes officielles et interactives",
+    "INAO",
+    "data.gouv.fr",
+    "Cartes pédagogiques",
+    "ent2d.ac-bordeaux.fr",
+    "elephorm.com",
+    "mollat.com"
+   ],
+   "cles": [
+    "cartes officielles et interactives",
+    "INAO",
+    "data.gouv.fr",
+    "cartes pedagogiques",
+    "ent2d.ac-bordeaux.fr",
+    "elephorm.com",
+    "mollat.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "ent2d.ac-bordeaux.fr",
+    "inao.gouv.fr",
+    "mollat.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C05-claude-r1",
+   "requete_id": "C05",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Producteurs qui vendent en direct",
+    "Ferme Elixaia (Lecumberry, Pays basque)",
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "inao.gouv.fr",
+    "espacepro.ossau-iraty.fr"
+   ],
+   "cles": [
+    "producteurs qui vendent en direct",
+    "ferme elixaia",
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "INAO",
+    "espacepro.ossau-iraty.fr"
+   ],
+   "domaines_cites": [
+    "espacepro.ossau-iraty.fr",
+    "guide-du-paysbasque.com",
+    "inao.gouv.fr",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C05-claude-r2",
+   "requete_id": "C05",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr"
+   ],
+   "cles": [
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr"
+   ],
+   "domaines_cites": [
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C05-claude-r3",
+   "requete_id": "C05",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Acheter directement à la ferme",
+    "Trouver d'autres producteurs",
+    "tourisme64.com",
+    "ossau-iraty.fr"
+   ],
+   "cles": [
+    "acheter directement a la ferme",
+    "trouver d'autres producteurs",
+    "tourisme64.com",
+    "ossau-iraty.fr"
+   ],
+   "domaines_cites": [
+    "ossau-iraty.fr",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C06-claude-r1",
+   "requete_id": "C06",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "jura-tourism.com",
+    "camping-car.com",
+    "routard.com",
+    "macommune.info",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "jura-tourism.com",
+    "camping-car.com",
+    "routard.com",
+    "macommune.info",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "camping-car.com",
+    "inao.gouv.fr",
+    "jura-tourism.com",
+    "macommune.info",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C06-claude-r2",
+   "requete_id": "C06",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "jura-tourism.com",
+    "en.montagnes-du-jura.fr",
+    "macommune.info"
+   ],
+   "cles": [
+    "jura-tourism.com",
+    "en.montagnes-du-jura.fr",
+    "macommune.info"
+   ],
+   "domaines_cites": [
+    "en.montagnes-du-jura.fr",
+    "jura-tourism.com",
+    "macommune.info"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C06-claude-r3",
+   "requete_id": "C06",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "routard.com",
+    "ariegepyrenees.com"
+   ],
+   "cles": [
+    "INAO",
+    "routard.com",
+    "ariegepyrenees.com"
+   ],
+   "domaines_cites": [
+    "ariegepyrenees.com",
+    "inao.gouv.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C07-claude-r1",
+   "requete_id": "C07",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "sheridanscheesemongers.com",
+    "littlefarms.com",
+    "fr.gaultmillau.com",
+    "podcast.ausha.co"
+   ],
+   "cles": [
+    "sheridanscheesemongers.com",
+    "littlefarms.com",
+    "fr.gaultmillau.com",
+    "podcast.ausha.co"
+   ],
+   "domaines_cites": [
+    "fr.gaultmillau.com",
+    "littlefarms.com",
+    "podcast.ausha.co",
+    "sheridanscheesemongers.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C07-claude-r2",
+   "requete_id": "C07",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "tourisme-aveyron.com",
+    "generationvoyage.fr",
+    "gillespudlowski.com",
+    "sheridanscheesemongers.com",
+    "promocatalogues.fr",
+    "openig-geotrek-pnrgca.ataraxie.fr"
+   ],
+   "cles": [
+    "tourisme-aveyron.com",
+    "generationvoyage.fr",
+    "gillespudlowski.com",
+    "sheridanscheesemongers.com",
+    "promocatalogues.fr",
+    "openig-geotrek-pnrgca.ataraxie.fr"
+   ],
+   "domaines_cites": [
+    "generationvoyage.fr",
+    "gillespudlowski.com",
+    "openig-geotrek-pnrgca.ataraxie.fr",
+    "promocatalogues.fr",
+    "sheridanscheesemongers.com",
+    "tourisme-aveyron.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C07-claude-r3",
+   "requete_id": "C07",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "tourisme-occitanie.com",
+    "openig-geotrek-pnrgca.ataraxie.fr",
+    "promocatalogues.fr"
+   ],
+   "cles": [
+    "tourisme-occitanie.com",
+    "openig-geotrek-pnrgca.ataraxie.fr",
+    "promocatalogues.fr"
+   ],
+   "domaines_cites": [
+    "openig-geotrek-pnrgca.ataraxie.fr",
+    "promocatalogues.fr",
+    "tourisme-occitanie.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C08-claude-r1",
+   "requete_id": "C08",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "salon-fromage.com",
+    "consoglobe.com",
+    "tasteoffrancemag.com",
+    "extranet.inao.gouv.fr",
+    "croq-kilos.com"
+   ],
+   "cles": [
+    "salon-fromage.com",
+    "consoglobe.com",
+    "tasteoffrancemag.com",
+    "INAO",
+    "croq-kilos.com"
+   ],
+   "domaines_cites": [
+    "consoglobe.com",
+    "croq-kilos.com",
+    "extranet.inao.gouv.fr",
+    "salon-fromage.com",
+    "tasteoffrancemag.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C08-claude-r2",
+   "requete_id": "C08",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO",
+    "Wikipédia"
+   ],
+   "entites": [
+    "en.wikipedia.org",
+    "extranet.inao.gouv.fr",
+    "croq-kilos.com",
+    "alti-mag.com"
+   ],
+   "cles": [
+    "Wikipédia",
+    "INAO",
+    "croq-kilos.com",
+    "alti-mag.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "croq-kilos.com",
+    "en.wikipedia.org",
+    "extranet.inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C08-claude-r3",
+   "requete_id": "C08",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "extranet.inao.gouv.fr",
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "alti-mag.com",
+    "synonyme-du-mot.com"
+   ],
+   "cles": [
+    "INAO",
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "alti-mag.com",
+    "synonyme-du-mot.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "extranet.inao.gouv.fr",
+    "synonyme-du-mot.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C09-claude-r1",
+   "requete_id": "C09",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C09-claude-r2",
+   "requete_id": "C09",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "dubocalalassiette.fr",
+    "alti-mag.com",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C09-claude-r3",
+   "requete_id": "C09",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C10-claude-r1",
+   "requete_id": "C10",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Poitou",
+    "Bourgogne",
+    "Auvergne-Rhône-Alpes",
+    "Sud",
+    "reussir.fr",
+    "france.fr",
+    "agra.fr",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "poitou",
+    "bourgogne",
+    "auvergne rhone alpes",
+    "sud",
+    "reussir.fr",
+    "france.fr",
+    "agra.fr",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "agra.fr",
+    "france.fr",
+    "inao.gouv.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C10-claude-r2",
+   "requete_id": "C10",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Poitou",
+    "Bourgogne",
+    "Auvergne-Rhône-Alpes",
+    "Sud",
+    "reussir.fr",
+    "produits-laitiers-aop.fr",
+    "agra.fr",
+    "france.fr"
+   ],
+   "cles": [
+    "poitou",
+    "bourgogne",
+    "auvergne rhone alpes",
+    "sud",
+    "reussir.fr",
+    "produits-laitiers-aop.fr",
+    "agra.fr",
+    "france.fr"
+   ],
+   "domaines_cites": [
+    "agra.fr",
+    "france.fr",
+    "produits-laitiers-aop.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C10-claude-r3",
+   "requete_id": "C10",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "reussir.fr",
+    "inao.gouv.fr",
+    "france.fr",
+    "agra.fr"
+   ],
+   "cles": [
+    "reussir.fr",
+    "INAO",
+    "france.fr",
+    "agra.fr"
+   ],
+   "domaines_cites": [
+    "agra.fr",
+    "france.fr",
+    "inao.gouv.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C11-claude-r1",
+   "requete_id": "C11",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Points communs",
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "memoireonline.com",
+    "chateauberne-vin.com",
+    "inao.gouv.fr"
+   ],
+   "cles": [
+    "points communs",
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "memoireonline.com",
+    "chateauberne-vin.com",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "chateauberne-vin.com",
+    "inao.gouv.fr",
+    "lemangeur-ocha.com",
+    "marques-de-france.fr",
+    "memoireonline.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C11-claude-r2",
+   "requete_id": "C11",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Lien au terroir",
+    "Étapes dans la zone",
+    "Matière première",
+    "Cahier des charges",
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "consoglobe.com"
+   ],
+   "cles": [
+    "lien au terroir",
+    "etapes dans la zone",
+    "matiere premiere",
+    "cahier des charges",
+    "marques-de-france.fr",
+    "lemangeur-ocha.com",
+    "consoglobe.com"
+   ],
+   "domaines_cites": [
+    "consoglobe.com",
+    "lemangeur-ocha.com",
+    "marques-de-france.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C11-claude-r3",
+   "requete_id": "C11",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "marques-de-france.fr",
+    "inao.gouv.fr",
+    "memoireonline.com",
+    "lemangeur-ocha.com"
+   ],
+   "cles": [
+    "marques-de-france.fr",
+    "INAO",
+    "memoireonline.com",
+    "lemangeur-ocha.com"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "lemangeur-ocha.com",
+    "marques-de-france.fr",
+    "memoireonline.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C12-claude-r1",
+   "requete_id": "C12",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "slate.fr",
+    "macommune.info",
+    "consoglobe.com",
+    "blw.admin.ch",
+    "extranet.inao.gouv.fr",
+    "Limites"
+   ],
+   "cles": [
+    "slate.fr",
+    "macommune.info",
+    "consoglobe.com",
+    "blw.admin.ch",
+    "INAO",
+    "limites"
+   ],
+   "domaines_cites": [
+    "blw.admin.ch",
+    "consoglobe.com",
+    "extranet.inao.gouv.fr",
+    "macommune.info",
+    "slate.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C12-claude-r2",
+   "requete_id": "C12",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Exemples probables",
+    "inao.gouv.fr",
+    "blw.admin.ch"
+   ],
+   "cles": [
+    "exemples probables",
+    "INAO",
+    "blw.admin.ch"
+   ],
+   "domaines_cites": [
+    "blw.admin.ch",
+    "extranet.inao.gouv.fr",
+    "inao.gouv.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C12-claude-r3",
+   "requete_id": "C12",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "macommune.info",
+    "blw.admin.ch",
+    "ossau-iraty.fr"
+   ],
+   "cles": [
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "macommune.info",
+    "blw.admin.ch",
+    "ossau-iraty.fr"
+   ],
+   "domaines_cites": [
+    "blw.admin.ch",
+    "draaf.bourgogne-franche-comte.agriculture.gouv.fr",
+    "macommune.info",
+    "ossau-iraty.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C13-claude-r1",
+   "requete_id": "C13",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "reussir.fr",
+    "produits-laitiers-aop.fr"
+   ],
+   "cles": [
+    "INAO",
+    "reussir.fr",
+    "produits-laitiers-aop.fr"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "produits-laitiers-aop.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C13-claude-r2",
+   "requete_id": "C13",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "produits-laitiers-aop.fr",
+    "inao.gouv.fr",
+    "reussir.fr",
+    "routard.com",
+    "quechoisir.org"
+   ],
+   "cles": [
+    "produits-laitiers-aop.fr",
+    "INAO",
+    "reussir.fr",
+    "routard.com",
+    "quechoisir.org"
+   ],
+   "domaines_cites": [
+    "inao.gouv.fr",
+    "produits-laitiers-aop.fr",
+    "quechoisir.org",
+    "reussir.fr",
+    "routard.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C13-claude-r3",
+   "requete_id": "C13",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "inao.gouv.fr",
+    "produits-laitiers-aop.fr",
+    "demotivateur.fr",
+    "reussir.fr",
+    "quechoisir.org"
+   ],
+   "cles": [
+    "INAO",
+    "produits-laitiers-aop.fr",
+    "demotivateur.fr",
+    "reussir.fr",
+    "quechoisir.org"
+   ],
+   "domaines_cites": [
+    "demotivateur.fr",
+    "inao.gouv.fr",
+    "produits-laitiers-aop.fr",
+    "quechoisir.org",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C14-claude-r1",
+   "requete_id": "C14",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 9,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "AOP Ossau-Iraty",
+    "Repérer les producteurs",
+    "ossau-iraty.fr",
+    "routard.com",
+    "Réserver",
+    "Vérifier les horaires",
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "shop.lavenir.net"
+   ],
+   "cles": [
+    "aop ossau iraty",
+    "reperer les producteurs",
+    "ossau-iraty.fr",
+    "routard.com",
+    "reserver",
+    "verifier les horaires",
+    "tourisme64.com",
+    "guide-du-paysbasque.com",
+    "shop.lavenir.net"
+   ],
+   "domaines_cites": [
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "routard.com",
+    "shop.lavenir.net",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C14-claude-r2",
+   "requete_id": "C14",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Route du Fromage AOP Ossau-Iraty",
+    "Choisir un lieu sur la route officielle.",
+    "ossau-iraty.fr",
+    "Réserver.",
+    "Adapter la visite à la saison.",
+    "tourisme64.com",
+    "Bethmale",
+    "fr.gaultmillau.com"
+   ],
+   "cles": [
+    "route du fromage aop ossau iraty",
+    "choisir un lieu sur la route officielle.",
+    "ossau-iraty.fr",
+    "reserver.",
+    "adapter la visite a la saison.",
+    "tourisme64.com",
+    "bethmale",
+    "fr.gaultmillau.com"
+   ],
+   "domaines_cites": [
+    "fr.gaultmillau.com",
+    "ossau-iraty.fr",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C14-claude-r3",
+   "requete_id": "C14",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 14,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Repérer les producteurs",
+    "Réserver",
+    "Confirmer les horaires",
+    "Ferme Agerria",
+    "Ferme Ametzalde",
+    "Ferme Beira",
+    "Ferme Serbielle",
+    "Fromagerie Matocq",
+    "ossau-iraty.fr",
+    "tourisme64.com",
+    "en-pays-basque.fr",
+    "alliance-elevage.com",
+    "routard.com",
+    "guide-du-paysbasque.com"
+   ],
+   "cles": [
+    "reperer les producteurs",
+    "reserver",
+    "confirmer les horaires",
+    "ferme agerria",
+    "ferme ametzalde",
+    "ferme beira",
+    "ferme serbielle",
+    "fromagerie matocq",
+    "ossau-iraty.fr",
+    "tourisme64.com",
+    "en-pays-basque.fr",
+    "alliance-elevage.com",
+    "routard.com",
+    "guide-du-paysbasque.com"
+   ],
+   "domaines_cites": [
+    "alliance-elevage.com",
+    "en-pays-basque.fr",
+    "guide-du-paysbasque.com",
+    "ossau-iraty.fr",
+    "routard.com",
+    "tourisme64.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "C15-claude-r1",
+   "requete_id": "C15",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "cles": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "domaines_cites": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C15-claude-r2",
+   "requete_id": "C15",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Épiceries et fromageries en ligne.",
+    "timeout.fr",
+    "Producteurs et fromageries en vente directe.",
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "Sites des producteurs ou des syndicats d'appellation."
+   ],
+   "cles": [
+    "epiceries et fromageries en ligne.",
+    "timeout.fr",
+    "producteurs et fromageries en vente directe.",
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "sites des producteurs ou des syndicats d'appellation."
+   ],
+   "domaines_cites": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C15-claude-r3",
+   "requete_id": "C15",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Fromagerie du Château",
+    "fromagerie-du-chateau.com",
+    "timeout.fr",
+    "pagesjaunes.fr"
+   ],
+   "cles": [
+    "fromagerie du chateau",
+    "fromagerie-du-chateau.com",
+    "timeout.fr",
+    "pagesjaunes.fr"
+   ],
+   "domaines_cites": [
+    "fromagerie-du-chateau.com",
+    "pagesjaunes.fr",
+    "timeout.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C16-claude-r1",
+   "requete_id": "C16",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 11,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Chardonnay floral",
+    "Crémant du Jura",
+    "Poulsard",
+    "Bleu de Gex AOP",
+    "Vin de paille",
+    "Arbois blanc",
+    "Macvin du Jura",
+    "jura-tourism.com",
+    "jura-vins.com",
+    "bac-pro-csr-63.webself.net",
+    "labalaguere.com"
+   ],
+   "cles": [
+    "chardonnay floral",
+    "cremant du jura",
+    "poulsard",
+    "bleu de gex aop",
+    "vin de paille",
+    "arbois blanc",
+    "macvin du jura",
+    "jura-tourism.com",
+    "jura-vins.com",
+    "bac-pro-csr-63.webself.net",
+    "labalaguere.com"
+   ],
+   "domaines_cites": [
+    "bac-pro-csr-63.webself.net",
+    "jura-tourism.com",
+    "jura-vins.com",
+    "labalaguere.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C16-claude-r2",
+   "requete_id": "C16",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Vin de Paille",
+    "falstaff.com",
+    "matchingfoodandwine.com"
+   ],
+   "cles": [
+    "vin de paille",
+    "falstaff.com",
+    "matchingfoodandwine.com"
+   ],
+   "domaines_cites": [
+    "falstaff.com",
+    "matchingfoodandwine.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "C16-claude-r3",
+   "requete_id": "C16",
+   "type": "categorie",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Crémant du Jura",
+    "Poulsard",
+    "Comté très affiné (24 mois ou plus)",
+    "jura-tourism.com",
+    "jura-vins.com",
+    "bac-pro-csr-63.webself.net",
+    "agriculture.gouv.fr"
+   ],
+   "cles": [
+    "cremant du jura",
+    "poulsard",
+    "comte tres affine",
+    "jura-tourism.com",
+    "jura-vins.com",
+    "bac-pro-csr-63.webself.net",
+    "agriculture.gouv.fr"
+   ],
+   "domaines_cites": [
+    "agriculture.gouv.fr",
+    "bac-pro-csr-63.webself.net",
+    "jura-tourism.com",
+    "jura-vins.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K01-claude-r1",
+   "requete_id": "K01",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Lequel choisir ?",
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "fr.vikidia.org",
+    "dubocalalassiette.fr"
+   ],
+   "cles": [
+    "lequel choisir ?",
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "fr.vikidia.org",
+    "dubocalalassiette.fr"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "dubocalalassiette.fr",
+    "fr.vikidia.org",
+    "synonyme-du-mot.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K01-claude-r2",
+   "requete_id": "K01",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "extranet.inao.gouv.fr",
+    "alti-mag.com",
+    "belambra.fr",
+    "synonyme-du-mot.com"
+   ],
+   "cles": [
+    "INAO",
+    "alti-mag.com",
+    "belambra.fr",
+    "synonyme-du-mot.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "belambra.fr",
+    "extranet.inao.gouv.fr",
+    "synonyme-du-mot.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K01-claude-r3",
+   "requete_id": "K01",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 5,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "Comté ou beaufort ?",
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "fromage-beaufort.com",
+    "extranet.inao.gouv.fr"
+   ],
+   "cles": [
+    "comte ou beaufort ?",
+    "alti-mag.com",
+    "synonyme-du-mot.com",
+    "fromage-beaufort.com",
+    "INAO"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "extranet.inao.gouv.fr",
+    "fromage-beaufort.com",
+    "synonyme-du-mot.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K02-claude-r1",
+   "requete_id": "K02",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "fromagerie-du-chateau.com",
+    "ariegepyrenees.com",
+    "touslesprix.com",
+    "rcf.fr",
+    "slate.fr",
+    "reussir.fr"
+   ],
+   "cles": [
+    "fromagerie-du-chateau.com",
+    "ariegepyrenees.com",
+    "touslesprix.com",
+    "rcf.fr",
+    "slate.fr",
+    "reussir.fr"
+   ],
+   "domaines_cites": [
+    "ariegepyrenees.com",
+    "fromagerie-du-chateau.com",
+    "rcf.fr",
+    "reussir.fr",
+    "slate.fr",
+    "touslesprix.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K02-claude-r2",
+   "requete_id": "K02",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "Vente directe",
+    "Fromagerie en ligne spécialisée",
+    "reussir.fr",
+    "rcf.fr",
+    "touslesprix.com",
+    "fromagerie-du-chateau.com",
+    "Critères pour choisir un site"
+   ],
+   "cles": [
+    "vente directe",
+    "fromagerie en ligne specialisee",
+    "reussir.fr",
+    "rcf.fr",
+    "touslesprix.com",
+    "fromagerie-du-chateau.com",
+    "criteres pour choisir un site"
+   ],
+   "domaines_cites": [
+    "fromagerie-du-chateau.com",
+    "rcf.fr",
+    "reussir.fr",
+    "touslesprix.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K02-claude-r3",
+   "requete_id": "K02",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "fromagerie-du-chateau.com",
+    "ariegepyrenees.com",
+    "touslesprix.com",
+    "Lait cru ou pasteurisé.",
+    "rcf.fr",
+    "reussir.fr"
+   ],
+   "cles": [
+    "fromagerie-du-chateau.com",
+    "ariegepyrenees.com",
+    "touslesprix.com",
+    "lait cru ou pasteurise.",
+    "rcf.fr",
+    "reussir.fr"
+   ],
+   "domaines_cites": [
+    "ariegepyrenees.com",
+    "fromagerie-du-chateau.com",
+    "rcf.fr",
+    "reussir.fr",
+    "touslesprix.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K03-claude-r1",
+   "requete_id": "K03",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "alti-mag.com",
+    "paperjam.lu",
+    "extranet.inao.gouv.fr",
+    "senior-vacances.com"
+   ],
+   "cles": [
+    "alti-mag.com",
+    "paperjam.lu",
+    "INAO",
+    "senior-vacances.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "extranet.inao.gouv.fr",
+    "paperjam.lu",
+    "senior-vacances.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K03-claude-r2",
+   "requete_id": "K03",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "reussir.fr",
+    "alti-mag.com",
+    "mon-sejour-en-montagne.com",
+    "anycheese.com"
+   ],
+   "cles": [
+    "reussir.fr",
+    "alti-mag.com",
+    "mon-sejour-en-montagne.com",
+    "anycheese.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "anycheese.com",
+    "mon-sejour-en-montagne.com",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K03-claude-r3",
+   "requete_id": "K03",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 4,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [],
+   "entites": [
+    "alti-mag.com",
+    "lesfreresbernard.fr",
+    "tastefrance.com",
+    "stkilianscheeseshop.com"
+   ],
+   "cles": [
+    "alti-mag.com",
+    "lesfreresbernard.fr",
+    "tastefrance.com",
+    "stkilianscheeseshop.com"
+   ],
+   "domaines_cites": [
+    "alti-mag.com",
+    "lesfreresbernard.fr",
+    "stkilianscheeseshop.com",
+    "tastefrance.com"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "K04-claude-r1",
+   "requete_id": "K04",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 8,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "Fromages AOP (CNAOL)",
+    "INAO"
+   ],
+   "entites": [
+    "INAO",
+    "French Food Decoder",
+    "Elephorm",
+    "fromages-aop.com",
+    "produits-laitiers-aop.fr",
+    "data.gouv.fr",
+    "facarospauls.com",
+    "elephorm.com"
+   ],
+   "cles": [
+    "INAO",
+    "french food decoder",
+    "elephorm",
+    "Fromages AOP (CNAOL)",
+    "produits-laitiers-aop.fr",
+    "data.gouv.fr",
+    "facarospauls.com",
+    "elephorm.com"
+   ],
+   "domaines_cites": [
+    "data.gouv.fr",
+    "elephorm.com",
+    "facarospauls.com",
+    "fromages-aop.com",
+    "inao.gouv.fr",
+    "produits-laitiers-aop.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K04-claude-r2",
+   "requete_id": "K04",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 7,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "INAO",
+    "Produits laitiers AOP",
+    "produits-laitiers-aop.fr",
+    "agriculture.ec.europa.eu",
+    "reussir.fr",
+    "echodumardi.com",
+    "agra.fr"
+   ],
+   "cles": [
+    "INAO",
+    "produits laitiers aop",
+    "produits-laitiers-aop.fr",
+    "agriculture.ec.europa.eu",
+    "reussir.fr",
+    "echodumardi.com",
+    "agra.fr"
+   ],
+   "domaines_cites": [
+    "agra.fr",
+    "agriculture.ec.europa.eu",
+    "echodumardi.com",
+    "produits-laitiers-aop.fr",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": true
+  },
+  {
+   "id": "K04-claude-r3",
+   "requete_id": "K04",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 6,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "Fromages AOP (CNAOL)",
+    "INAO"
+   ],
+   "entites": [
+    "INAO",
+    "agriculture.ec.europa.eu",
+    "CNAOL",
+    "produits-laitiers-aop.fr",
+    "marques-de-france.fr",
+    "dubocalalassiette.fr"
+   ],
+   "cles": [
+    "INAO",
+    "agriculture.ec.europa.eu",
+    "Fromages AOP (CNAOL)",
+    "produits-laitiers-aop.fr",
+    "marques-de-france.fr",
+    "dubocalalassiette.fr"
+   ],
+   "domaines_cites": [
+    "agriculture.ec.europa.eu",
+    "dubocalalassiette.fr",
+    "inao.gouv.fr",
+    "marques-de-france.fr",
+    "produits-laitiers-aop.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K05-claude-r1",
+   "requete_id": "K05",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 2,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "extranet.inao.gouv.fr",
+    "lebasic.com"
+   ],
+   "cles": [
+    "INAO",
+    "lebasic.com"
+   ],
+   "domaines_cites": [
+    "extranet.inao.gouv.fr",
+    "lebasic.com"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K05-claude-r2",
+   "requete_id": "K05",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 2,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "INAO"
+   ],
+   "entites": [
+    "extranet.inao.gouv.fr",
+    "presse.filiere-laitiere.fr"
+   ],
+   "cles": [
+    "INAO",
+    "presse.filiere-laitiere.fr"
+   ],
+   "domaines_cites": [
+    "extranet.inao.gouv.fr",
+    "presse.filiere-laitiere.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  },
+  {
+   "id": "K05-claude-r3",
+   "requete_id": "K05",
+   "type": "comparaison",
+   "moteur": "claude",
+   "erreur": false,
+   "marque_dans_question": false,
+   "marque_citee": false,
+   "position": null,
+   "nb_entites": 3,
+   "site_cite_en_source": false,
+   "site_consulte": false,
+   "concurrents_connus": [
+    "Fromages AOP (CNAOL)",
+    "INAO"
+   ],
+   "entites": [
+    "extranet.inao.gouv.fr",
+    "fromages-aop.com",
+    "reussir.fr"
+   ],
+   "cles": [
+    "INAO",
+    "Fromages AOP (CNAOL)",
+    "reussir.fr"
+   ],
+   "domaines_cites": [
+    "extranet.inao.gouv.fr",
+    "fromages-aop.com",
+    "reussir.fr"
+   ],
+   "declare_ne_pas_trouver": false
+  }
+ ]
+}

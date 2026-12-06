@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Audit GEO — $marque</title>
+<style>
+@page { size: A4; margin: 12mm 13mm 11mm; }
+:root { --encre:#1d1f1c; --doux:#5e625a; --trait:#d9dbd3; --fond:#f5f5f0; --vert:#2f6b4f; --rouge:#a8432f; --ocre:#9a6b1f; }
+* { box-sizing: border-box; }
+body { margin:0; font: 8.6pt/1.34 "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--encre); background:#fff; }
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+header { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:1px solid var(--encre); padding-bottom:5px; margin-bottom:9px; }
+h1 { font-size:17pt; margin:0; letter-spacing:-.2px; }
+h1 small { display:block; font-size:9pt; font-weight:400; color:var(--doux); letter-spacing:0; margin-top:2px; }
+.signe { text-align:right; font-size:8pt; color:var(--doux); }
+h2 { font-size:10pt; margin:8px 0 4px; padding-bottom:2px; border-bottom:1px solid var(--trait); }
+p { margin:3px 0; }
+.scores { display:grid; grid-template-columns: repeat($nb_cols, 1fr); gap:7px; margin:4px 0 6px; }
+.score { border:1px solid var(--trait); border-radius:6px; padding:7px 9px; }
+.score .ia { font-size:8pt; color:var(--doux); }
+.score .val { font-size:18pt; font-weight:700; line-height:1.1; }
+.score .det { font-size:7.6pt; color:var(--doux); }
+table { width:100%; border-collapse:collapse; font-size:7.2pt; }
+th { text-align:left; font-weight:600; color:var(--doux); border-bottom:1px solid var(--encre); padding:2px 4px; }
+td { border-bottom:1px solid var(--trait); padding:1.6px 4px; vertical-align:top; }
+td.cut { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:0; }
+td.n { text-align:center; white-space:nowrap; }
+.t { display:inline-block; font-size:6.8pt; padding:0 4px; border-radius:3px; background:var(--fond); color:var(--doux); }
+.oui { color:var(--vert); font-weight:700; } .non { color:var(--rouge); font-weight:700; }
+.ecart { margin:0 0 6px; }
+.ecart b { font-size:9pt; }
+.pastille { display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:5px; vertical-align:1px; }
+.mesure { background:var(--vert); } .suppose { background:var(--ocre); }
+.statut { font-size:7.2pt; color:var(--doux); }
+ol.plan { margin:2px 0; padding-left:16px; } ol.plan li { margin:2px 0; }
+.note { font-size:7.4pt; color:var(--doux); }
+.deux { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+.preuve { font-family: Menlo, monospace; font-size:6.6pt; color:var(--doux); }
+a { color:inherit; }
+body.long table { font-size:6.8pt; } body.long td { padding:1.2px 4px; }
+</style>
+</head>
+<body class="$classe">
+<section class="page">
+<header>
+ <h1>Visibilité dans les IA : $marque<small>$sous_titre</small></h1>
+ <div class="signe">Audit GEO · mesure du $date<br>Xipirons · Bertrand Vernot</div>
+</header>
+<p>$intro</p>
+<h2>Score de visibilité par IA</h2>
+<div class="scores">$scores</div>
+<p class="note">$note_scores</p>
+<h2>Ce que les IA citent à sa place</h2>
+$occupants
+<h2>Les $nb_requetes questions posées ($reps répétitions chacune)</h2>
+$tableau
+</section>
+<section class="page">
+<header>
+ <h1>Écarts et plan d'action<small>$marque · $date</small></h1>
+ <div class="signe"><span class="pastille mesure"></span>mesuré &nbsp; <span class="pastille suppose"></span>supposé</div>
+</header>
+<h2>Les 5 écarts principaux</h2>
+$ecarts
+<h2>Plan d'action sur 30 jours</h2>
+<ol class="plan">$plan</ol>
+<h2>Signaux comparés</h2>
+$signaux
+<h2>Méthode, limites, preuves</h2>
+<p class="note">$methode</p>
+<p class="note"><b>$rappel</b></p>
+<p class="preuve">$preuves</p>
+</section>
+</body>
+</html>
